@@ -629,6 +629,142 @@ article>table tr:nth-child(odd) td{background:#f8fafa}
  .course .chapter p{margin-bottom:9px}
  .basis .lead{font-size:17px}
 }
+/* Illustrated edition — main reading route and full section reader */
+article:not(.open7)>.localnav,article:not(.open7)>.localnav~:not(.refs):not(#end){display:none!important}
+article.open7>.caseIntro{margin-top:26px}
+.read7{font-size:17px;line-height:1.86;overflow-wrap:anywhere}
+.read7 .unit7,.read7 .move7{margin:32px 0 0}
+.read7 .unit7:first-child{margin-top:0}
+.read7 h3,.read7 .unit7 h3{display:block;font-size:clamp(20px,2.25vw,26px);line-height:1.4;margin:0 0 14px;text-wrap:pretty}
+.read7 h3 span,.read7 .unit7 h3 span{display:block;font-weight:700;font-size:13px;letter-spacing:.055em;margin:0 0 6px;color:var(--teal);border:0}
+.read7 p{line-height:1.85;margin:10px 0 14px}
+.read7 .lead{font-size:18px}
+.read7 .vChart{margin:18px 0 15px}
+.read7 .plate7{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(152px,1fr);align-items:center;gap:15px;background:#f1f5f6;padding:14px 18px 14px 10px;border-radius:5px}
+.read7 .plate7 svg{width:100%;display:block;max-height:246px}
+.read7 .vChart p{font-size:15px;line-height:1.8;margin:5px 0;color:#374d56}
+.read7 .plate7 p{padding-left:16px;border-left:2px solid #8eafb2}
+.read7 .tyreKey{margin-bottom:12px}
+.stints7{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;margin:16px 0 6px}
+.stints7>div{display:grid;grid-column:1/-1;grid-template-columns:1fr 2fr;font-size:15px;text-align:center;gap:4px}
+.stints7 b{background:#ffcf47;color:#302506;padding:10px 0;border-radius:3px}
+.stints7 b+b{background:#f8f9fa;border:1px solid #bdc8cd;color:#1d353e}
+.stints7 small{font-size:13px;color:#4b6167}
+.stints7 small:last-child{text-align:right}
+.year7,.roundTitle7,.roundWinner7{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.year7{background:#132d36;color:white;padding:14px 22px;font-size:15px;line-height:1.5}
+.year7 b{padding-right:20px;color:#92e5cf;border-right:1px solid #4d6870}
+.year7 strong{font-size:27px;margin-right:5px}
+.year7 i{font-style:normal;color:#b4cecf}
+.map7{margin:16px 0 6px;border:1px solid #cbd8da;border-radius:7px;overflow:hidden}
+.week7{scroll-margin-top:calc(var(--nav) + 10px);padding:16px 21px 8px}
+.weekBtns,.try7{display:flex;gap:6px;flex-wrap:wrap}
+.weekBtns{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.weekBtns button,.try7 button{min-height:42px;border:1px solid #9cbab4;color:#0b6358;background:white;font-size:15px;font-weight:600;padding:8px;border-radius:5px}
+.weekBtns button[aria-pressed=true],.try7 button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.roundTitle7{padding:15px 0 9px;gap:4px;line-height:1.45;font-size:16px}
+.roundTitle7 span{font-size:13px;color:#526774}
+.oneDay7{display:grid;grid-template-columns:68px 1fr 1fr;gap:6px;margin:5px 0}
+.oneDay7>div{display:grid;align-content:center;border-radius:4px;font-size:16px;line-height:1.45;padding:9px 14px}
+.oneDay7>div:first-child{padding:4px;text-align:center}
+.oneDay7 small{font-size:13px;color:#4f6a76}
+.session7{background:#eef2f4;color:#2e444d}
+.session7.grid7{background:#e0eef9;color:#0c4d7b}
+.session7.pts7{background:#fce8dc;color:#902d11}
+.session7 span{font-size:14px;margin-top:3px}
+.session7:only-of-type,.oneDay7>div:nth-child(2):last-child{grid-column:2/4}
+.day7 p{font-size:15px;margin:12px 0}
+.roundWinner7{gap:6px;flex-wrap:wrap;font-size:14px;padding:10px 0 4px;border-top:1px solid #d6dedf}
+.roundWinner7 a,.expand7,.read7 .quiz7{color:var(--teal);font-weight:600;line-height:1.5}
+.roundWinner7 b{margin-right:auto}
+.allRounds7{margin:0;padding:0 20px 10px;border-top:1px solid #cbd8da;background:#f8fafb}
+.allRounds7 summary,.notes7 summary{font-size:15px;font-weight:600;cursor:pointer;line-height:1.5;padding:12px 0}
+.allRounds7 summary span{font-weight:400;color:#496772;font-size:13px}
+.month7>div{display:flex;align-items:center;gap:6px;flex-wrap:wrap;position:relative;padding:6px 0 6px 58px;border-top:1px solid #dce4e7;font-size:14px}
+.month7 b{position:absolute;left:1px;top:9px;font-size:13px;color:#44636b}
+.month7 button{font-size:14px;min-height:36px;color:#243c48;background:white;border:1px solid #d3dddf;padding:6px 9px;border-radius:4px}
+.month7 button:hover,.month7 button[aria-pressed=true]{border-color:var(--teal);background:#d9f4eb;color:#02473f}
+.month7 button span{font-size:12px;color:#3f626b;margin-right:5px}
+.month7 i{font-style:normal;background:#ffdfc9;color:#90300d;font-size:11px;font-weight:bold;margin-left:4px;padding:1px 3px}
+.note7{font-size:13px;color:#485c64;line-height:1.65;margin-top:9px}
+.strip7{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:21px;margin:18px 0}
+.strip7 li{position:relative;padding:12px 10px;background:#e6f3ee;line-height:1.52;color:#124b46;font-size:15px;overflow-wrap:anywhere}
+.strip7 li:not(:last-child):after{content:'→';position:absolute;right:-19px;top:calc(50% - 12px);font-size:17px;color:#176d60}
+.strip7 small{display:block;color:#12725f;font-size:12px;margin-bottom:3px}
+.sheet7{margin:16px 0 12px;border:1px solid #cedadd;border-radius:5px;overflow:hidden}
+.sheet7 table{margin:0;width:100%;font-size:15px;line-height:1.65;table-layout:auto;border:0;border-collapse:collapse;overflow-wrap:anywhere}
+.sheet7 :is(th,td){text-align:left;vertical-align:top;border:0;border-top:1px solid #dce5e9;padding:11px 15px;background:white;color:#25404a}
+.sheet7 thead th{background:#223b46;color:white;border-top:0;font-weight:600}
+.sheet7 tbody th{font-weight:600;background:#edf3f4}
+.sheet7.result7 tbody tr:last-child>*{background:#e7f6ef;color:#074a41}
+.sheet7 :first-child{word-break:normal}
+.sheet7 th:first-child{min-width:4.7em}
+.funnel7>div{display:grid;grid-template-columns:73px 1fr 90px;align-items:center;gap:10px;margin:8px 0;background:#f3f6f7;padding-right:12px;border-radius:3px;overflow:hidden}
+.funnel7 b{display:block;background:#143d47;color:#fff;text-align:center;height:100%;padding:10px 0}
+.funnel7 div>div{display:flex;flex-wrap:wrap;justify-content:space-around;font-size:15px;gap:2px 9px}
+.funnel7 small{color:#a5351a;text-align:right}
+.scale7>div{display:grid;grid-template-columns:1.8fr repeat(10,minmax(0,1fr));font-size:16px;text-align:center;background:#e9f2ef;padding:7px 3px}
+.scale7>div:first-child{background:#163845;color:white}
+.scale7>div:last-child{background:#f6f1e5}
+.bars7{padding:14px 16px;background:#eff5f6;font-size:15px;line-height:1.6}
+.bars7>div{display:grid;grid-template-columns:minmax(90px,25%) 1fr auto;gap:12px;margin-top:9px;align-items:center}
+.bars7 i,.bars7 i b{height:14px;background:#dde6e8;display:block}
+.expand7{font-size:15px;display:inline-block;margin:9px 0 0;border-bottom:1px solid #7bbeb0}
+.related7{display:grid;gap:6px;color:white;background:#163442;border-left:5px solid #ec5b38;width:100%;margin:19px 0 12px;padding:16px 20px;text-align:left}
+.related7 small{font-size:13px;color:#acdfd3}.related7 b{font-size:18px}.related7 span{font-size:14px}
+.related7:hover{background:#204b56}
+.focus7{display:grid;gap:6px;justify-items:start}
+.notes7{border-top:1px solid #d6e0e2;border-bottom:1px solid #d6e0e2;margin:14px 0;background:#fff}
+.notes7[open]{padding-bottom:16px}
+.quiz7{font-size:16px}
+#feature .guide7 p{line-height:1.85;margin:10px 0 15px;font-size:16px}
+.label7,#feature .label7{display:block;font-size:17px;line-height:1.5;letter-spacing:0;color:#083e3b;font-weight:700;margin:25px 0 12px}
+#feature .guide7 #raceArt{margin-top:15px}
+.law7,.what7{border-left:3px solid #197e68;background:#eef7f4;padding:15px 19px;color:#183d39}
+#feature .law7 p,#feature .what7 p{margin:0;color:#173b3a}
+#feature .what7 .try7{margin:14px 0}
+.try7 button{padding:9px 15px}
+.what7 .ifOut7{border-top:1px solid #accfc4;padding-top:10px}
+#feature .guide7 .vote7{display:grid;grid-template-columns:1fr 1fr;text-align:left;padding:0;border:1px solid #b6c9cd;color:#183841;gap:0;background:white;font-weight:400;line-height:1.65}
+#feature .vote7 span{display:block;padding:11px 14px;font-size:15px}
+#feature .vote7 span:first-child{grid-column:1/-1;background:#e4f0ef;font-size:16px;font-weight:bold}
+#feature .vote7 span:last-child{border-left:1px solid #e1e8e9}
+#feature .vote7:hover,#feature .vote7[aria-pressed=true]{outline:2px solid var(--teal)}
+#feature .vote7[aria-pressed=true] span:first-child{background:#0c6458;color:white}
+.vote7 strong{display:block;font-size:13px;color:#096c58}
+.vote7 span:last-child strong{color:#9d351a}
+.judge7{margin:18px 0 14px;border-block:1px solid #cbdada}
+.judge7 div{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:12px 0;line-height:1.75}
+.judge7 div+div{border-top:1px solid #d6e3e5}
+.judge7 dt{font-weight:700;color:var(--teal)}
+.judge7 dd{margin:0}
+@media(max-width:760px){
+ .read7{font-size:16px}.read7 .unit7,.read7 .move7{margin-top:25px}
+ .read7 h3,.read7 .unit7 h3{font-size:20px;margin-bottom:10px}
+ .read7 .lead{font-size:16px}.read7 p{line-height:1.78}
+ .read7 .plate7{display:block;padding:10px 10px 11px;max-width:100%}
+ .read7 .plate7 p{padding:0 3px;border:0;font-size:14px}
+ .read7 .plate7 svg{max-width:425px;margin:auto}
+ .year7{padding:10px 11px;gap:4px;font-size:12px}.year7 strong{font-size:19px;margin-right:1px}
+ .year7 b{display:none}.week7{padding:11px 10px 6px}
+ .weekBtns button,.try7 button{font-size:13px;padding:7px 5px}
+ .roundTitle7{font-size:14px;flex-wrap:wrap}.roundTitle7 span{font-size:12px}
+ .oneDay7{grid-template-columns:41px 1fr 1fr;gap:4px}
+ .oneDay7>div{font-size:14px;padding:8px 6px}.oneDay7>div:first-child{font-size:13px;padding:3px 0}
+ .session7 span{font-size:12px}.roundWinner7,.roundWinner7 a{font-size:13px}
+ .day7 p{font-size:14px}.allRounds7{padding-inline:10px}.allRounds7 summary span{font-size:12px}
+ .month7>div{gap:4px;padding-left:40px}.month7 button{font-size:13px;padding:5px}.month7 b{font-size:12px}
+ .sheet7 table{font-size:14px}.sheet7 :is(th,td){padding:8px 7px}.sheet7 th:first-child{min-width:3.6em}
+ .scale7>div{font-size:13px}.strip7{gap:16px}
+ .strip7 li{padding:8px;font-size:14px}.strip7 li:not(:last-child):after{font-size:14px;right:-15px}
+ .funnel7>div{grid-template-columns:51px 1fr 68px;gap:4px;font-size:14px;padding-right:7px}
+ .funnel7 div>div{font-size:13px;line-height:1.5;padding:4px 0}.funnel7 small{font-size:12px}
+ .law7,.what7{padding:12px 13px}.judge7 div{display:block}.judge7 dd{margin-top:6px}
+ #feature .vote7 span{padding:9px 10px;font-size:14px}
+ .label7,#feature .label7{font-size:16px}
+ .read7 .basisRefs{gap:0}.read7 .basisRefs a{padding:4px 0}
+}
+@media(max-width:360px){.sheet7 table{font-size:13px}.sheet7 :is(th,td){padding:7px 5px}.strip7 li{font-size:13px}.weekBtns button{font-size:12px}.year7{font-size:11px}.year7 strong{font-size:17px}}
 </style></head>
 <body><header><div class="wrap top">
  <a href="#home" class="brand"><svg viewBox="0 0 55 32" aria-hidden="true"><path fill="#df2d1c" d="M0 30L21 2H53L47 10H26L11 30Z"/><path fill="#171d23" d="M17 30L29 14H43L37 22H33L27 30Z"/></svg>赛车课堂</a>
@@ -1566,7 +1702,7 @@ function topStory(single){
  return `<div class="funHead">${single?'<button data-list>‹ 全部故事</button><button data-ask class="askStory" aria-haspopup="dialog">提问</button>':'<strong>F1 最有趣的地方</strong>'}<button class="ret" data-return>${returnLabel()}　×</button></div>`
 }
 function caseMatches(){
- return storyData.filter(s=>(!category||caseGroups[category][1].includes(s.id))&&(!unread||!didCase(s.id))&&(!query.trim()||[s.name,s.hook,s.where,s.tag,...s.brief].join(' ').toLowerCase().includes(query.trim().toLowerCase())))
+ return storyData.filter(s=>(!category||caseGroups[category][1].includes(s.id))&&(!unread||!didCase(s.id))&&(!query.trim()||[s.name,s.hook,caseGuides[s.id-1][0],s.where,s.tag,...s.brief].join(' ').toLowerCase().includes(query.trim().toLowerCase())))
 }
 function refreshList(){
  const entries=caseMatches();
@@ -1599,9 +1735,9 @@ function displayStory(i){
  who=i;syncCase();
  feature.innerHTML=`<div class="inside">${topStory(true)}<div class="funInner single">
  <div class="topicLine">${pad(s.id)}　/　20　　${s.where}　·　${s.tag}</div><h2>${s.name}</h2>
- <div id="raceArt">${storyArt(i)}</div><div class="caseBoard">${s.board.map(([l,v])=>`<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
- <div class="caseMono">01　/　回到现场<span>当年规则 · 图为示意</span></div>${caseParas(s.brief)}${lookupCase(i)}
- <div class="fork"><b>${s.ask}</b>${s.choices.map((label,k)=>`<button data-vote="${k}"><em>${'AB'[k]}</em>${label}</button>`).join('')}<button class="skip" data-vote="-1">直接看结局和录像 ↓</button></div>
+ ${storySetup7(s,i)}
+
+
  <div id="ending"></div><div class="bottomFun"><button class="lightbtn" data-list>挑其他故事</button><button class="cta" data-return>${returnLabel()}</button></div></div></div>`;
  feature.scrollTop=0;
 }
@@ -1611,7 +1747,7 @@ function caseJump(el){
 function caseMovie(s){
  const official=s.sources.filter(([t,u])=>/录像|车载镜头/.test(t)||u.includes('/video/'));
  if(caseClips[s.id]&&!official.some(x=>x[1]===caseClips[s.id][1]))official.push(caseClips[s.id]);
- return `<section class="caseVideo"><div class="caseMono">03　/　带着问题看录像</div><p>${s.watch}</p>
+ return `<section class="caseVideo"><div class="caseMono">看录像时注意这里</div><p>${s.watch}</p>
  ${film('case'+s.id)}<div class="raceLinks">${official.map(([t,u])=>caseLink(['F1 官网 · '+t.replace(/^F1 录像 · |^F1 /,''),u])).join('')}</div>
  ${bonusFilms[s.id]?`<details><summary>再看一段　·　${reels[bonusFilms[s.id]][4]}</summary>${film(bonusFilms[s.id])}</details>`:''}</section>`
 }
@@ -1621,14 +1757,14 @@ function reveal(v){
  feature.querySelectorAll('[data-vote]').forEach(b=>b.setAttribute('aria-pressed',v==b.dataset.vote));$('#raceArt').innerHTML=storyArt(who,true);
  const [n,j]=casePath[who],next=storyData.find(x=>x.id>s.id&&!didCase(x.id))||storyData.find(x=>!didCase(x.id))||storyData[s.id%20];
  const readingTitle=lessons[n-1].lines.filter(l=>l[0]==='#')[j-1]?.slice(1)||lessons[n-1].title;
- $('#ending').innerHTML=`<div class="caseMono">02　/　当时发生了什么</div><h3 id="caseVerdict" tabindex="-1">${s.result}</h3>
- <div class="shortcuts"><button data-skip-to="events">关键时刻 ↓</button><button data-skip-to="caseVideo">看录像 ↓</button><button data-skip-to="caseWhy">妙在哪里 ↓</button></div>
+ $('#ending').innerHTML=`<div class="caseMono">06　/　真实复盘</div><h3 id="caseVerdict" tabindex="-1">${s.result}</h3>
+ ${judgment7(s)}<div class="shortcuts"><button data-skip-to="events">关键时刻 ↓</button><button data-skip-to="caseVideo">看录像 ↓</button><button data-skip-to="caseWhy">算一算 ↓</button></div>
  ${a===null?'<p class="uncertain">'+clue+'</p>':''}
  <div class="twoCalls">${s.comments.map((r,k)=>`<div class="${v===k?'picked':''}"><div>${'AB'[k]}　${s.choices[k]}</div><small>${v===k?'你的选择　':''}${a===k?clue:''}</small><p>${r}</p></div>`).join('')}</div>
  <h4>回看关键时刻</h4><ol class="events">${s.timeline.map(([t,d])=>`<li><b>${t}</b><p>${d}</p></li>`).join('')}</ol>
  ${caseMovie(s)}
- <div class="caseWhy"><div class="caseMono">04　/　拆开这次判断</div><aside class="mathBox"><h4>${s.math[0]}</h4><p>${s.math[1]}</p>${caseSlider(s.id)}</aside>
- <h4>妙在哪里</h4>${caseParas(s.why)}
+ <div class="caseWhy"><div class="caseMono">回到计时和证据</div><aside class="mathBox"><h4>${s.math[0]}</h4><p>${s.math[1]}</p>${caseSlider(s.id)}</aside>
+ <h4>再看一层</h4>${caseParas(s.why)}
  <details class="different"><summary>换个条件　·　${s.counter[0]}</summary><p>${s.counter[1]}</p></details></div>
  <details class="caseRef"><summary>核对原始资料　·　${s.sources.length} 条</summary>${s.sources.map(x=>caseLink(x)).join('')}</details>
  <button class="learn" data-section="${n},${j}">延伸阅读　·　第 ${pad(n)} 讲　${readingTitle} ↗</button>
@@ -1739,7 +1875,7 @@ function roadmap(n,l){
  const question=n===0?'排位赛也一起发车吗？看两辆车如何计时':l.lines[at].slice(1).split('|')[0];
  const fast='<a class="walkLink" href="'+href(sid)+'"><span>看过程</span><b>'+question+'</b><span aria-hidden="true">↓</span></a>';
  names.push('本讲小测');
- return `<div class="outline" tabindex="-1"><div><b>本讲目录</b><small>点击小节直达</small></div>${fast}${n?`<a class="trialJump" href="#lesson-${n+1}-practice"><b>本讲推演　${readingCases[n].title}</b><span>去试试 ↓</span></a>`:''}<div class="stations">${names.map((s,i)=>`<a href="${href(i)}"><em>${pad(i+1)}</em><span>${s}</span></a>`).join('')}</div></div><div class="localnav"><a href="#lesson-${n+1}">↑ 基础</a><select id="where" aria-label="跳到本讲小节">${names.map((s,i)=>`<option value="${href(i)}">${pad(i+1)}　${s}</option>`).join('')}</select><a href="${href(names.length-1)}">小测 ↓</a></div>`
+ return `<div class="outline" tabindex="-1"><div><b>分节详读 · 规则、图解与推演</b><small>点选小节展开</small></div>${fast}${n?`<a class="trialJump" href="#lesson-${n+1}-practice"><b>本讲推演　${readingCases[n].title}</b><span>去试试 ↓</span></a>`:''}<div class="stations">${names.map((s,i)=>`<a href="${href(i)}"><em>${pad(i+1)}</em><span>${s}</span></a>`).join('')}</div></div><div class="localnav"><a href="#lesson-${n+1}">↑ 主课</a><select id="where" aria-label="跳到本讲小节">${names.map((s,i)=>`<option value="${href(i)}">${pad(i+1)}　${s}</option>`).join('')}</select><a href="${href(names.length-1)}">小测 ↓</a></div>`
 }
 let currentHeadings=[];
 function bindRoad(){
@@ -1748,7 +1884,7 @@ function bindRoad(){
 }
 function jumpRoad(){
  const target=location.hash.split('-')[2], index=target==='practice'&&reading>0?currentHeadings.length-2:Number(target)-1;
- if(currentHeadings[index])currentHeadings[index].scrollIntoView({block:'start'});else window.scrollTo(0,0);
+ mode7(target);if(currentHeadings[index])currentHeadings[index].scrollIntoView({block:'start'});else window.scrollTo(0,0);
  bar()
 }
 function updateRoad(){
@@ -2111,29 +2247,10 @@ function bindQualifying(){
  paint();
 }
 
-// 2026. The introductory material is always visible, before the outline and case.
+// Shared examples, sources and reading titles for book7.js.
 const basics = [
  {
   "caseName": "墨西哥城站，分站胜利和年度冠军分属两人",
-  "lead": "F1 是世界一级方程式锦标赛。每支车队按共同的技术规则造车，派两名车手各开一辆。大家在一条封闭赛道上反复跑圈。一个比赛周末叫一站，把全年的分站连起来，就是一个赛季。",
-  "steps": [
-   [
-    "一站怎么比",
-    "先用自由练习熟悉赛道、试车。接着跑排位赛，车手从维修区各自出发，比谁最快跑完一整圈。成绩越好，通常正赛的起跑位置越靠前。如果有发车位处罚，还要按处罚调整。"
-   ],
-   [
-    "一场怎么赢",
-    "正赛通常按发车顺序排好，红灯全熄，大家一起起跑。领跑者跑完规定圈数后，终点挥黑白格旗。先看谁完成的圈数多，同圈数再看过线先后，最后计入处罚。第一个冲线的人通常赢得这一站。"
-   ],
-   [
-    "一年怎么算",
-    "正常发满积分的正赛，前十名依次得 25、18、15、12、10、8、6、4、2、1 分。少数周末还另跑一场短比赛，叫冲刺赛，前八名从 8 分到 1 分递减。两场的分都算，排位赛本身不发这些分。"
-   ],
-   [
-    "谁是冠军",
-    "同一笔分记进两张榜。车手自己全年得分争车手冠军，两辆车为车队取得的分加在一起争车队冠军。一旦对手把剩下的分全拿走也追不上，就能提前夺冠。"
-   ]
-  ],
   "title": "同一次冲线，两张榜各加多少",
   "setup": "假设这是足额计分的正赛，甲队一辆车夺冠。切换另一辆车的名次，看看谁的分数会变。",
   "choices": [
@@ -2154,25 +2271,6 @@ const basics = [
  },
  {
   "caseName": "日本站排位，比较两种计时",
-  "lead": "圈速就是赛车从计时线出发，绕赛道一整圈再回到同一条线所花的时间。转播里常见的 1:30.500，读作 1 分 30 秒 500 毫秒。时间越短，这一圈越快。",
-  "steps": [
-   [
-    "一圈怎样拆开看",
-    "全圈通常分成三段，写成 S1、S2、S3。把同一圈的三段用时相加就得到圈速。某一段变紫，表示当时全场这一段最快。测速点只记录车经过那一刻有多快，单位是公里每小时。"
-   ],
-   [
-    "轮胎在做什么",
-    "轮胎贴着路面，能让车加速、减速、改变方向。能传递这些力的本领叫抓地力。把大部分抓地力都拿去刹车时，留给转向的余地就少了。"
-   ],
-   [
-    "弯道怎样跑",
-    "车手通常在直道末端刹车，逐渐松开刹车、转动方向盘，经过最贴近弯道内侧的位置，也就是弯心。出弯时逐渐回正方向盘、踩下油门。出弯早一点加速，优势可能延续一整条直道。"
-   ],
-   [
-    "成绩算哪一圈",
-    "排位赛每个阶段看该阶段最快的有效单圈。被认定违规并删除的圈速不能用。正赛则要把几十圈接起来跑，还得考虑轮胎能撑多久。"
-   ]
-  ],
   "title": "哪一圈更快",
   "setup": "假设甲跑了 30、30、30 秒，共 90 秒。乙的第一段只用 29 秒，第二段用 30 秒。只改乙的最后一段。",
   "choices": [
@@ -2192,27 +2290,6 @@ const basics = [
  },
  {
   "caseName": "一次换胎从哪里开始、到哪里结束",
-  "lead": "赛车靠四条轮胎接触地面。橡胶抓得住路面，车手才能晚一点刹车、快一点过弯。连续跑圈会让橡胶升温、磨损，抓地力也会变。车队换胎有两个理由，一是满足比赛规则，二是让余下的路跑得更快或更安全。",
-  "steps": [
-   [
-    "看胎壁颜色，先分干地和湿地",
-    "路面干燥时用表面没有排水沟的光头胎。每站通常选三种配方，也就是三种橡胶性能不同的规格。红色软胎通常更容易很快跑出好成绩，白色硬胎通常能多跑一些圈，黄色中性胎介于两者之间。哪款最快还看路面和温度。",
-    "下雨后要排水。绿色半雨胎适合湿滑、积水较少的路面，蓝色全雨胎能排更多水。颜色告诉你是什么胎，用了几圈要另看胎龄。"
-   ],
-   [
-    "一套和一种怎样数",
-    "两条前胎加两条后胎，配成一套。把四条旧黄胎全换成新黄胎，车手用了两套胎，仍然只用了一种规格。常规周末每位车手通常共分到 13 套干地胎，冲刺周末是 12 套。练习、排位和比赛共用，还要分批归还。"
-   ],
-   [
-    "正赛必须换几次",
-    "2026 年，若车手在正赛里没用过半雨胎或全雨胎，就必须实际使用至少两种干地规格，其中至少一种是赛前指定的正赛规格。指定的意思是这站提前公布了哪些胎能满足这项要求。",
-    "所以一场正常连续跑完的干地正赛，通常至少进站换一次胎。只换同色胎不够。真正用过雨用胎的车手不再受这条两种干胎要求约束。仅仅下过雨不算。冲刺赛也没有这条正赛要求。"
-   ],
-   [
-    "车队喊 Box 时会发生什么",
-    "Box 是叫车手进维修区。车手离开主赛道，减到维修区规定的速度，停在自家车位。技师换好轮胎，确认安全才放车。车手沿出口回到赛道。对手一直在全速跑，所以停车换胎就算只用两秒，名次也可能掉好几位。"
-   ]
-  ],
   "title": "换过胎了，满足规则了吗",
   "setup": "假设正赛正常完赛，本站指定中性胎和硬胎。箭头左边是起步时装的胎，右边是换上并实际跑过的胎。",
   "choices": [
@@ -2237,25 +2314,6 @@ const basics = [
  },
  {
   "caseName": "用两段路读懂车队的两条指令",
-  "lead": "F1 赛车同时使用燃油和电力，所以叫混合动力赛车。负责烧油做功的机器叫内燃机，负责用电出力的机器叫电动机。它们和供能、控制装置等合在一起，叫动力单元，转播中常简写成 PU。",
-  "steps": [
-   [
-    "油和电怎样推动车",
-    "燃油燃烧，推动发动机内部的活塞，带动一根叫曲轴的轴转动。电池供电时，电机也能出力。两股力通过一组齿轮传到后轮。减速时，后轮还能反过来带动电机发电，把一部分能量存回电池。"
-   ],
-   [
-    "为什么不能中途再加油",
-    "车手从维修区驶向发车格，开始赛前侦察圈后，直到比赛结束信号出示，规则禁止给车加油或抽油。进站能换轮胎，不能顺便把油加满。带油太少可能撑不到终点，带得太多又要多背重量。"
-   ],
-   [
-    "油够用，每秒也有限制",
-    "想一想水箱和水龙头。箱里还剩几升是储量，每秒能流多少取决于开口。F1 还要算流出的燃料含有多少能量。每单位时间送入发动机的燃料能量，叫燃油能量流率。2026 年设有总上限，转速较低时限制还能更严。"
-   ],
-   [
-    "电量够，电机也有限制",
-    "电池里还存着多少叫能量，电机这一刻出力有多快看功率。车速很高时，通常允许用来加速的电功率会下降。符合追车条件时可以用另一套上限，这就是下一讲的超车模式。正常超越对手并不要求先拿到它。"
-   ]
-  ],
   "title": "省油和加速能出现在同一圈",
   "setup": "假设车队发现照当前开法，跑到终点会少一点油。下面是同一圈的两个地点。",
   "choices": [
@@ -2275,28 +2333,6 @@ const basics = [
  },
  {
   "caseName": "追车时，电要留到哪一段用",
-  "lead": "超车，就是后车在赛道上超过前车。只要当时允许超车，且双方遵守攻防规则，后车就可以凭更好的出弯、更晚的刹车等办法争位置。没有超车模式，照样能超车。",
-  "steps": [
-   [
-    "为什么还要设超车模式",
-    "跟在前车后面过弯，后车可能因为气流受扰而不得不放慢。两车若以相近的速度进入直道，后车很难在下一个弯前追到并排。2026 年的超车模式（Overtake）给已经追得很近的车一次在高速段继续加速的机会。"
-   ],
-   [
-    "它具体多给了什么",
-    "电池存电，电机用电帮助后轮加速。每秒能用多少电，受电功率上限约束。普通状态下车速高到一定程度，上限就会下降。激活超车模式后，部分高速区间的上限更高，电机能多帮一段。",
-    "举个数字例子。按正常抓地、没有分站或路段特殊限制的基础规则，时速 320 公里时，普通上限是 200 千瓦，超车模式下是 350 千瓦。千瓦是衡量功率的单位。多出来的 150 千瓦是允许使用的差额，电池没电就用不出来。"
-   ],
-   [
-    "正赛和冲刺赛怎样取得资格",
-    "先看赛事控制是否开放系统。开放后，赛道上的检测线负责量差距，比较两辆车先后通过同一条线隔了几秒。必须小于本站公布的门槛。车开得越快，同样一秒对应的距离就越长。",
-    "符合条件的后车随后越过激活线，收到车上控制系统的激活提示，才可以用。下一次检测若已落后超过门槛，过激活线时会撤销。超到前面的瞬间，资格不会立刻转给另一辆车。"
-   ],
-   [
-    "哪些时候有区别",
-    "比赛起步后要等领跑车首次通过检测线才开放。发生事故，赛事派安全车带队减速时，或官方宣布路面处于低抓地状态时，系统会关闭。练习和排位中，系统开放时直接激活，无需刻意追车。",
-    "方向盘上的 Boost 是车手请求调用动力的操作，领跑者也能用来防守。Overtake 改变的是允许的上限。满足条件还可能多获一点回收额度，但车手仍得靠赛车发电，电池里不会凭空多出电。"
-   ]
-  ],
   "title": "跟两辆车过两条线",
   "setup": "采用 2026 年迈阿密站的 1.0 秒门槛。两条线相隔 149 米，指赛道上两个位置的距离。下面是假设的正赛场景。后车此前没有资格，车上有电。点选条件看结果。",
   "choices": [
@@ -2321,25 +2357,6 @@ const basics = [
  },
  {
   "caseName": "同一个右弯，前面有车时有什么不同",
-  "lead": "赛车向前跑时，空气绕过车身，也从车底流过。空气在不同表面施加的力加起来，既能向下压车，又会把车往后拖。研究空气怎样流动和施力，就是空气动力学。",
-  "steps": [
-   [
-    "两个力各有什么用",
-    "把车往下按的力叫下压力。轮胎被压得更紧，通常能提供更多转弯所需的抓地力。把车往后拖的力叫空气阻力。车速越高，克服阻力越费力，直道末端尤其明显。"
-   ],
-   [
-    "哪些地方能调",
-    "车头横着的翼面叫前翼，车尾高处的是尾翼，车身下方引导气流的是底板。技师调整允许改变的角度、车身离地高度等，让前后轮的抓地表现适合这条赛道，这叫调校。"
-   ],
-   [
-    "车手开着车能改什么",
-    "2026 年的主动空气动力学允许车手在规定区域、系统开放等条件下切换翼片状态。直道模式主要减小阻力，回到弯道状态能恢复更多下压力。车手不能随意选翼片角度。"
-   ],
-   [
-    "为什么跟车时表现会变",
-    "前车留下的气流叫尾流。直道上跟在后面，后车受到的阻力可能减小。到了弯里，紊乱气流却可能让后车损失下压力。切翼片不要求离前车小于一秒，给追车者额外电力使用条件的超车模式另有规则。"
-   ]
-  ],
   "title": "一次调校要把一整圈算完",
   "setup": "假设换了尾翼后，赛车在弯里合计快 0.4 秒。只改变在直道合计损失的时间。",
   "choices": [
@@ -2360,25 +2377,6 @@ const basics = [
  },
  {
   "caseName": "墨西哥城站，两次看不见的换位",
-  "lead": "赛道上有碎片、赛车停在危险位置，或者工作人员需要进场时，后面的车可能还在全速驶来。赛道边的旗子、电子灯板和车内提示，用来告诉车手从哪里开始减速、能不能争位置，以及何时恢复比赛。",
-  "steps": [
-   [
-    "危险只在一段路上",
-    "局部单黄旗表示前方有危险，车手必须减速、准备改向，在危险区内禁止超车。双黄旗要求更大幅度减速，甚至要准备停车。经过解除该段警示的绿旗后，还要确认有没有覆盖全场的限制。"
-   ],
-   [
-    "需要所有车都慢下来",
-    "虚拟安全车（VSC）让每辆车按规定的分段最低用时减速，跑得太快就违规。实体安全车（SC）会真的开上赛道，在前面带队。两种情况下通常都不能超车，比赛圈数都在继续计算。"
-   ],
-   [
-    "危险大到不能继续跑",
-    "红旗代表比赛暂停。车手减速，按指令返回维修区，不能继续争名次。若能恢复比赛，按官方确认的顺序和发车方式重启。屏幕暂停前闪过的排名还可能调整。"
-   ],
-   [
-    "谁来判罚",
-    "赛事总监负责现场比赛的控制。赛事干事是作出体育裁决的人员，他们结合视频、计时和当事人的说法判断违规。有时车手被罚几秒，赛道位置暂时没变，处罚会在停车或结算成绩时体现。"
-   ]
-  ],
   "title": "同样领先 8 秒，两种减速有何不同",
   "setup": "假设甲和乙在同一圈，甲在前。没有进站，也没有车被允许越过车队。",
   "choices": [
@@ -2400,25 +2398,6 @@ const basics = [
  },
  {
   "caseName": "同款动力，车身和散热方案各自设计",
-  "lead": "F1 车队既要派车参赛，也要承担造车责任。国际汽车联合会（FIA）规定了赛车可以做成什么样、哪些设计必须由车队掌握，以及到了比赛周末还能改什么。车队可以在这些限制内做出不同的车。",
-  "steps": [
-   [
-    "从驾驶舱向外认车",
-    "车手坐在坚固的生存舱里，悬挂把车轮和车身连接起来。前翼、底板和尾翼引导空气，帮助轮胎压住路面。驾驶舱两侧鼓出的车身叫侧箱，开口引入空气，帮内部的散热器带走热量。"
-   ],
-   [
-    "同款发动机为什么不等于同款车",
-    "发动机、电机和供能装置等组成动力单元。车队可以向厂商采购动力单元。装进自家车以后，进气口大小、冷却管路和车身外形都会影响它能否长时间稳定出力。"
-   ],
-   [
-    "零件得过两道检查",
-    "第一道看实物。尺寸、重量、强度和工作方式都要符合技术规则。第二道看来源。以车队专属件为例，核心概念设计要由本队负责，相关权利要按规则由本队独占或控制。按规定可以委托生产，但不能直接拿对手的设计来用。"
-   ],
-   [
-    "什么时候可以改",
-    "练习时可以在规则内比较不同方案。进入封闭车检状态后，即使车还在自家车库，也只能做规则放行或获准的工作。换回相同规格的损坏零件和临时换成另一种设计，处理方式不同。"
-   ]
-  ],
   "title": "新车队能直接买什么",
   "setup": "假设你要为下个赛季准备赛车。这三个部件各受不同的供应规则约束。",
   "choices": [
@@ -2443,25 +2422,6 @@ const basics = [
  },
  {
   "caseName": "假设三周后要用上新前翼",
-  "lead": "车队在赛季中会重新设计零件，争取让赛车更快或更可靠。这类改进叫升级。以车头的前翼为例，换个形状会改变流向整辆车的空气。做整批实物前，工程师要先判断改动到底有没有用。",
-  "steps": [
-   [
-    "怎样在工厂试一辆车",
-    "电脑模拟把车和周围空气分成很多小区域，计算空气怎样流动，叫计算流体力学（CFD）。风洞则是一座能制造可控气流的试验设施。把缩小的赛车模型放进去吹风，就能测出阻力和向下压车的力。最后还要看实车的表现。"
-   ],
-   [
-    "钱的限制叫预算帽",
-    "预算帽限制车队一个财年内按规则计入的成本。2026 年在全年不超过 24 站的情况下，基数是 2.15 亿美元，另有指数调整等规定。造零件、做备件和修复损坏会挤占资源，有些支出如车手报酬则按规定排除。"
-   ],
-   [
-    "试验还有另一套限额",
-    "空气动力学测试限制简称 ATR。全年分六个测试期。每期分别限制风洞运行次数、吹风时间、占用时间，以及电脑可测试的新形状数和计算用量。钱还有剩，也不能买回已经用完的次数。"
-   ],
-   [
-    "为什么要看车队排名",
-    "规则给排名靠后的车队更多试验机会，方便追赶。前三期看上年度车队排名，后三期按第三期最后一天结束时的本年度排名重新分配。按常规系数，第一名拿基准的 70%，第七名拿 100%，第十名及以后和新队拿 115%。"
-   ]
-  ],
   "title": "一次测试期里能开几次风洞",
   "setup": "以每期 320 次为基准，暂不考虑处罚和特别调整。只改排名，其他条件相同。",
   "choices": [
@@ -2486,25 +2446,6 @@ const basics = [
  },
  {
   "caseName": "拉斯维加斯站，按时间顺序看三张榜",
-  "lead": "冲线时，计时系统记录赛车经过终点的先后。赛后，检查人员还要核对赛车是否合规，赛事干事也可能仍在调查事故。转播里看到的过线顺序、临时成绩和最终公布的名次，因此可能不同。",
-  "steps": [
-   [
-    "先分清查什么",
-    "体育规则管比赛怎么跑，例如能不能超车、进站时有没有超速。技术规则管赛车本身，例如重量是否达标、车底指定位置有没有磨得太薄。车开得守规矩，赛车本身也得通过检查。"
-   ],
-   [
-    "从测量到裁决",
-    "车检就是按规则核对赛车、零件和数据。检查人员把发现写进报告，负责技术监督的技术代表可以把疑点提交赛事干事，也就是作出裁决的人员。干事看条款、证据和车队解释，决定是否违规、后果是什么。看到调查通知时，结论还没出来。"
-   ],
-   [
-    "处罚怎样影响成绩",
-    "普通时间罚如果在允许的停站中已按规定执行，就不用在终点再加一遍。尚未执行而需折算到完赛时间的，先加上秒数再排序。若被取消该场成绩，这辆车会从有效排名中移除，后面的合资格车手相应递补。"
-   ],
-   [
-    "读文件按什么顺序",
-    "先看临时成绩找车号，再看该车的检查报告或赛事干事决定，最后看最新官方成绩和脚注。若有抗议、复核或上诉程序，还要核对之后有没有更新的决定。"
-   ]
-  ],
   "title": "领跑者被罚 5 秒，谁赢了",
   "setup": "假设甲、乙同圈，甲先冲线。甲有 5 秒普通时间罚尚未执行，按规定加到完赛时间。其余人都落后很远。",
   "choices": [
@@ -2546,15 +2487,6 @@ function basisPicture(n,idx){
  if(n===3&&idx===0)return '<div class="powerKey"><b>加速时，油和电一起出力</b><div>油箱 → 内燃机 ↘<br>电池 → 电　机 ↗<strong>传动系统 → 后轮</strong></div><b>刹车回收时，能量往回走</b><p>后轮 → 电机发电 → 电池储存</p></div>';
  return '';
 }
-function startLesson(n,seen){
- const a=basics[n],text=s=>glossary(s,seen);
- const step=([title,...paras],idx)=>'<section class="basisStep"><h3><span>'+pad(idx+1)+'</span>'+title+'</h3>'+paras.map(t=>'<p>'+text(t)+'</p>').join('')+basisPicture(n,idx)+'</section>';
- const buttons=a.choices.map(([s],i)=>'<button type="button" data-compare="'+i+'" aria-pressed="'+(!i)+'" aria-controls="basisResult">'+s+'</button>').join('');
- return '<section class="basis" aria-label="本讲基础"><p class="lead">'+text(a.lead)+'</p>'+a.steps.map(step).join('')+
- '<section class="basicDemo"><small>教学示例 · 点选不同情况</small><h3>'+a.title+'</h3><p>'+a.setup+'</p>'+
- '<div role="group" aria-label="切换条件">'+buttons+'</div>'+(n===4?'<div class="twoLines"></div>':'')+'<p role="status" aria-live="polite" id="basisResult">'+a.choices[0][1]+'</p></section>'+
- '<div class="basisRefs"><b>规则与资料</b>'+a.refs.map(basisLink).join('')+'</div></section>';
-}
 function bindBasics(n){
  const controls=document.querySelectorAll('[data-compare]');
  function compareGap(i){
@@ -2569,6 +2501,789 @@ function bindBasics(n){
  });
  const go=$('.jumpOutline');
  go.onclick=()=>{const o=$('.outline');o.focus({preventScroll:true});o.scrollIntoView({block:'start'})};
+}
+
+const caseGuides=[
+ [
+  "减阻尾翼 DRS",
+  "赛车尾部有一块把车压向路面的翼。减阻系统（DRS）能把其中一片翼板打开，让迎风阻力变小，车在直道上更容易加速。",
+  "2023 年正赛，系统开放时，在指定检测点落后前车不到 1 秒，才有机会在对应区域开翼。2026 年改用另一套追车机制。",
+  "新加坡的街道窄，塞恩斯第一，诺里斯第二。最后六圈，两辆换过较新轮胎的梅赛德斯正迅速赶来。塞恩斯要防的是四辆车里的哪一辆？",
+  "塞恩斯控速/诺里斯能开翼/拉塞尔更难超过他",
+  "假设拉塞尔跟在诺里斯后面 0.6 秒。改动前两辆车在检测点的间隔。",
+  "相差 1.1 秒",
+  "只有第三名能借到开翼优势，第二名更难守。",
+  "相差 0.8 秒",
+  "第二、第三名都具备开翼条件。第三名少了一项相对优势。",
+  "让第二名暂时够不到你",
+  "第三名超掉他就能直接追你",
+  "让第二名帮你挡住新胎追兵",
+  "第二名也有机会攻击你",
+  "塞恩斯赛后解释，他主动稍微放慢，让诺里斯能用 DRS 抵挡身后的追兵。",
+  "他只需要在检测点附近控好间隔。过线后再守好弯道，就能让两个原本互相竞争的人短暂拥有同一个目标。"
+ ],
+ [
+  "同圈连停",
+  "无线电里喊 Box，意思是让车手进维修区。两位队友同一圈进站，先后使用同一个车位和同一组换胎技师，叫同圈连停。",
+  "安全车出来带队慢行，赛道上的对手也得减速，进站因此少丢一些时间。带队期间通常禁止在赛道上超车。上海这次维修区开放，两辆车都可以进站，离开车位时仍得安全放行。",
+  "2018 年上海，赛道碎片引出安全车。红牛的维斯塔潘第三，里卡多第五。前方几辆车已错过这一圈的进站入口，两辆红牛正要到。",
+  "赛道对手减速/两车依次换胎/重启用软胎追赶",
+  "假设第一辆车占位加上技师复位需要 4 秒。改变第二辆车抵达的时间。",
+  "晚到 3 秒",
+  "车位还没空，第二辆至少等 1 秒。",
+  "晚到 6 秒",
+  "多出 2 秒准备，第二辆可以直接停到位。",
+  "两人一起抓住减速窗口",
+  "车位没腾空就要排队",
+  "确保第一辆车换好、避免挤作一团",
+  "下一圈车阵可能已挤紧",
+  "红牛判断两车之间有操作空间，决定让两辆车都趁全场减速换上软胎。",
+  "把停站损失降下来只是第一步。重启后里卡多还得把轮胎优势变成一次次刹车超越，另一辆车并没有收获同样结果。"
+ ],
+ [
+  "雨胎交接时机",
+  "干地用的光头胎表面没有排水槽，在干路贴地面积大。半雨胎有排水槽，路面变湿时更有把握，偏干时又容易过热。",
+  "2021 年正赛允许车手按路况换雨用胎。下雨不会自动要求全场同圈进站。",
+  "索契还剩最后几圈。诺里斯领先，汉密尔顿在追。五至七号弯已经很滑，其他路段还能跑。车手知道轮下怎样，车队还得判断第二波雨。",
+  "局部下雨/比较换胎成本/下一圈可能更湿",
+  "假设停站多花 24 秒，换完还有 4 圈，忽略车流。",
+  "每圈快 3 秒",
+  "共追回 12 秒，单算时间还亏 12 秒。",
+  "每圈快 8 秒",
+  "共追回 32 秒，扣掉停站还快 8 秒。打滑出界另算。",
+  "保住眼前的领先",
+  "大雨一来可能无法守住赛道",
+  "给继续加大的雨留余地",
+  "小雨若停就要承受停站损失",
+  "诺里斯感受到的第一波雨仍可应付，留场能避免主动让出第一。后续雨势超过了他们的预期。",
+  "关键是车队和车手分别掌握哪一半信息。局部抓地感受与整圈降雨预报需要在进站口前合并判断。"
+ ],
+ [
+  "提前进站反超",
+  "后车先换新胎，在前车还用旧胎时多抢几秒。等双方都停过，出站顺序就可能反转。",
+  "巴林这场干地正赛要用至少两种干地规格。进站圈次由车队选择，维修区行程和停车都计入比赛用时。",
+  "第 12 圈结束，汉密尔顿落后维斯塔潘 1.726 秒。前面几辆中游车陆续进站，原本会挡住汉密尔顿出站路线的车流散开了。",
+  "落后 1.726 秒/早停后跑快圈/对手出站再比",
+  "假设双方进站损失相同，只改汉密尔顿趁对手未停时累计抢到的时间。",
+  "抢回 1 秒",
+  "仍落后 0.726 秒，提前停并没有抢到位置。",
+  "抢回 3 秒",
+  "理论上领先 1.274 秒，这才是争到的实际位置。",
+  "利用空跑道和新胎",
+  "最后一段要用更老的胎",
+  "拖后停站，末段轮胎更新",
+  "眼前的出站空档可能消失",
+  "梅赛德斯等到出站后有机会不受阻挡，便让汉密尔顿先换胎，把空档用在新胎最有价值的几圈。",
+  "他们把赛道上的超车变成两段用时的比较，代价是终点前要用旧胎扛住反攻。"
+ ],
+ [
+  "回收额度和电量",
+  "电机既能用电推动后轮，又能被传动系统带着转来发电。发电时，一部分动力没有用于加速。",
+  "铃鹿这一站按当时规定限制单圈累计回收能量。电池还有空间和本圈还能回收，是两项不同的条件。",
+  "安全车准备回站时，梅赛德斯的拉塞尔排第三。恢复比赛后先被汉密尔顿超过，之后又在加速中被勒克莱尔超过。两次画面相似，工程师得查是不是同一原因。",
+  "看累计回收量/核对电机方向/对齐按键与换挡",
+  "假设本圈额度是 8 单位，电池还能装 3 单位。只改变之前已回收多少。",
+  "已回收 6",
+  "剩余额度 2，最多再收 2。",
+  "已回收 8",
+  "本圈额度用完，空着的 3 单位也不能接着用。",
+  "先查重启前已用额度",
+  "解释不了后来突然发电",
+  "逐次对上车载记录",
+  "要先同步几套数据的时间",
+  "车队事后把两次拆开查。第一次与回收额度有关，第二次要看按键和换挡为何在同一刻触发了程序问题。",
+  "同样是直道上加速变弱，第一处要改能量安排，第二处要修控制逻辑。只看电视油门条无法分辨。"
+ ],
+ [
+  "风洞测试配额",
+  "风洞让可控气流吹过赛车模型，量出空气向下压车和向后拖车的力。一次运行只能回答有限的问题。",
+  "2026 年按车队排名分配测试机会。每期基准 320 次，榜首 70%，第十名及以后和新队 115%。前半年的排名依据是上年车队榜。",
+  "迈凯伦以上年冠军身份进入新赛季。迈阿密站前，虽然当季暂列第三，工厂仍按上年排名使用额度。下面的 12 次分配是教学假设。",
+  "提出新形状/在风洞对照旧件/去赛道验证",
+  "同样 320 次基数，换一个排名。",
+  "上年第一",
+  "320 × 70% ＝ 224 次。",
+  "上年第十",
+  "320 × 115% ＝ 368 次，相差 144 次。",
+  "能筛更多外形",
+  "模型基准若有误，结果全受影响",
+  "有机会发现旧模型的偏差",
+  "只能试八个新方案",
+  "公开的是升级和成绩，车队没有公开怎样分配每次运行。若旧件与实车对不上，先做对照更有价值。",
+  "少测几款，可能换来其余每次试验都更可信。迈阿密的成绩能说明整车表现，不能反推某次风洞试验的贡献。"
+ ],
+ [
+  "重启发车格和维修区出口",
+  "红旗让比赛暂停。恢复时若安排静止发车，车辆要回到起跑格等灯灭。若在回发车格的这圈拐进维修区换胎，就得在维修区出口等候放行。",
+  "2021 年匈牙利站这次暂停期间允许换胎。重启前跟随安全车跑完一圈后，车手仍可进站，但会放弃原来的发车格。",
+  "赛道从湿转干，剩下 15 辆车都穿着半雨胎。汉密尔顿排第一，最先来到分岔口，看不到后面 14 辆车会怎么选。",
+  "先到路口/选择换胎地点/比较重启后位置",
+  "假设发车时其他车都刚刚换好干胎。改变雨势。",
+  "第一弯仍有水",
+  "半雨胎起步仍有抓地优势，先走有价值。",
+  "全圈已有干线",
+  "半雨胎很快吃亏。等大家跑快再进站，相对损失会更大。",
+  "按原位置起步",
+  "可能一圈后就要回来换胎",
+  "减速时先完成换胎",
+  "出口拥堵，失去第一格",
+  "梅赛德斯保留了最前发车格。站在第一辆车的视角，进站排队的风险可见，整支车阵都会进去却尚未确定。",
+  "最好的发车位也有信息劣势。后车能看到前车刚做的决定，头车不能回头再选一次。"
+ ],
+ [
+  "侦察圈和限时抢修",
+  "起跑前，车手先从维修区开往发车格，这趟叫侦察圈。之后大家再排队跑暖胎圈。两次出发之间有一段有限的修车时间。",
+  "2020 年须在暖胎圈前五分钟信号出示时装好车轮。修复碰撞损坏还须符合当时的车检要求，不能临时换一辆备用整车。",
+  "匈牙利下雨，维斯塔潘在去第七个发车格途中撞上护墙。前翼明显损坏，左前轮后面的转向和悬挂部件还得拆开看。",
+  "检查能否行驶/并行修复两处/装轮期限",
+  "假设距离装轮截止还有 9 分钟，拆装前翼用 5 分钟，修悬挂用 7 分钟。",
+  "依次完成",
+  "合计 12 分钟，超过期限 3 分钟。",
+  "能分两组同时做",
+  "长的一项用 7 分钟，理论上还剩 2 分钟检查和装轮。",
+  "车库工具更全",
+  "可能无法保住发车位置",
+  "争取从第七格起步",
+  "一旦发现更深的损伤，时间就不够",
+  "电视画面让红牛有理由先争取保留位置。车辆还能安全受控行驶，才有把它送到格上检查的前提。",
+  "关键在提前分工。外面的前翼和车轮内侧可以并行处理，有限空间里的维修还得按顺序衔接。"
+ ],
+ [
+  "双轴转向 DAS",
+  "正常转动方向盘会让两只前轮一起转向。梅赛德斯还能推拉方向盘，改变从上面看两只前轮前端的相对开合角，也叫前束。",
+  "2020 年行驶中不能调悬挂设定。争议是这套装置算转向还是调悬挂，必须用当年的条文判断，2021 年规定已经改变。",
+  "测试时镜头拍到汉密尔顿在直道上前后移动方向盘。奥地利站红牛正式抗议，干事需要判定这一动作到底控制了什么。",
+  "车手推拉/前轮开合变化/按功能归类",
+  "把两支笔当成从上面看到的前轮。",
+  "笔尖都向左",
+  "左右轮总体转向相同，车头改变方向。",
+  "两支笔尖对称张开",
+  "两轮之间的夹角变了，车头仍可能直行。这个差异让归类变得重要。",
+  "用转向机构的功能解释",
+  "还要回应它为何影响轮胎状态",
+  "强调行驶中车轮几何变了",
+  "必须证明变化属于被禁止的调节",
+  "干事审查了装置与转向系统怎样连接、由谁操纵、前轮怎样动作，据此驳回抗议。",
+  "“影响了什么”和“属于哪类装置”要分别举证。副作用像悬挂调节，不足以决定技术分类。"
+ ],
+ [
+  "车底滑块磨损",
+  "底板下方的滑块触地会变薄。赛后测剩余厚度，可以约束车队把车降得过低、反复刮地。",
+  "2025 年拉斯维加斯站相关测点最低 9.00 毫米，每处都得合格。不能拿较厚的一处抵消较薄的一处。",
+  "第 34 圈结束，迈凯伦的诺里斯第二，距头车约 5 秒。赛车高速跳动，工程师能看到触地风险，此时还没有赛后实测厚度。",
+  "车底触地/材料磨损/赛后逐点测量",
+  "假设另一测点为 9.10 毫米，只改第一个测点。",
+  "9.02 毫米",
+  "两个示例测点均达标，仍需检查其余项目。",
+  "8.95 毫米",
+  "这一处低于门槛 0.05 毫米。其他点再厚也不能补。",
+  "还有机会追第一",
+  "继续触地可能恶化磨损",
+  "减少后续磨损",
+  "已经磨掉的厚度补不回来",
+  "诺里斯后段确实放慢。车队只能减少接下来的触地，没法在行驶中重新量遍所有滑块。",
+  "这里最值得看的是赛中估计与赛后实测之间的差距。减速方向可能合理，却不一定来得及挽救成绩。"
+ ],
+ [
+  "封闭车检与雨地调校",
+  "封闭车检期间，赛车的设定被锁定，只允许做清单规定的调整。雨天抓地差，车队可能想增加把车压向地面的力。",
+  "2025 年本站，天气变化并不自动放开全部调整。塞恩斯若做超出允许范围的设定变更，就得从维修区起跑。",
+  "斯帕预报有雨。威廉姆斯的塞恩斯排第十五，阿尔本第五。两人用同一张天气预报，放弃各自发车位的代价却不同。",
+  "排位锁定设定/评估湿地圈数/权衡起步代价",
+  "假设改车起步损失 6 秒，湿地每圈赚 0.5 秒，干地每圈亏 0.2 秒。共跑 40 圈。",
+  "10 圈湿地",
+  "赚 5 秒，干地亏 6 秒，算上起步共亏 7 秒。",
+  "30 圈湿地",
+  "赚 15 秒，干地亏 2 秒，算上起步净赚 7 秒。",
+  "保住原位置",
+  "湿地可能缺少抓地力",
+  "能针对雨地重新设定",
+  "雨大到不能比赛时赚不到时间",
+  "塞恩斯从较后的位置换取调整自由。后来的湿地全速比赛时间有限，轮胎和停站也影响了结果。",
+  "要预测的是能以比赛速度跑多少湿地圈。雨下得越大，全场越可能被迫慢行。"
+ ],
+ [
+  "硬胎和软胎是本站的相对排序",
+  "干胎的 C 编号指具体配方。每站选三种，最软标红，居中标黄，最硬标白。",
+  "2024 年银石选 C1、C2、C3，蒙扎选 C3、C4、C5。蒙扎这场干地正赛要求使用至少两种规格，已经用过两种就不必为了凑次数再停。",
+  "勒克莱尔第 15 圈换上白圈 C3。到第 38 圈末，领先的皮亚斯特里再次进站。旧胎能否撑完第 53 圈，决定法拉利值不值得守住刚到手的位置。",
+  "选定三款配方/按本站软硬着色/结合磨损判断寿命",
+  "固定同一种 C3，只换赛道和本站入选的三种配方。",
+  "英国银石",
+  "C1、C2、C3 中最软，C3 标红。",
+  "意大利蒙扎",
+  "C3、C4、C5 中最硬，C3 标白。",
+  "省下再走一次维修区的时间",
+  "前轮若突然失去抓地就守不住",
+  "用新胎冲刺",
+  "先送掉手里的赛道位置",
+  "法拉利让勒克莱尔留场，要求他把轮胎带到终点。对手即使单圈更快，也要在剩下的圈数内追完差距。",
+  "同一种配方在两站承担不同任务。判断能不能撑到终点，要看本站的实跑表现，不能只认颜色。"
+ ],
+ [
+  "尾流和排位倒计时",
+  "前车穿过空气后，直道上的后车可能受到更小的阻力。为了借这股尾流，车手希望别人跑在前面。",
+  "排位赛比个人最快一圈，最后一节叫 Q3。倒计时归零前须越过计时线开始飞驰圈。已经开始的有效计时圈可以跑完，尚在准备的车来不及再开一圈。",
+  "蒙扎长直道多，红旗中断后仅剩最后一次机会。九辆车还能出场。维特尔排第四，第一轮曾在前方带队友，自己也想借一次尾流。",
+  "驶出维修区/准备圈越过计时线/全力跑飞驰圈",
+  "假设顺利完成准备圈后，本来能在倒计时结束前 9 秒过线。",
+  "车流耽误 6 秒",
+  "还剩 3 秒，可以开始最后一次计时。",
+  "车流耽误 11 秒",
+  "晚了 2 秒。即使随后跑出最快一圈也没有用。",
+  "保证先过线",
+  "直道缺少前车带动",
+  "争取更快的单圈",
+  "等待过久连开圈资格都丢",
+  "维特尔和多位对手都想得到前车帮助。彼此拖延把能够安全过线的余量耗尽，维特尔没能再开始一次计时。",
+  "排位时间是全场共用的。每个人都希望排在别人身后，结果可能让几乎所有人失去第二次机会。"
+ ],
+ [
+  "追近、跟住和超过",
+  "前车留下的气流能让后车在直道上减小阻力，也可能打乱后车车翼周围的气流，令它在弯里难以贴近。",
+  "2024 年仍用可开尾翼的 DRS。正赛正常开放时，要在指定检测点落后前车不到 1 秒，再在对应区域使用。追到 1 秒内也不等于已能并排。",
+  "伊莫拉跑完 55 圈，诺里斯还差维斯塔潘 2.364 秒，剩下 8 圈。进入主直道之前连续几个弯，恰恰是跟车最难的地方。",
+  "远处追回时间/近处过弯掉速/直道重建速度差",
+  "假设每圈追近幅度固定，不计超车另需的时间。",
+  "每圈快 0.2 秒",
+  "8 圈追回 1.6 秒，仍差 0.764 秒。",
+  "每圈快 0.4 秒",
+  "8 圈有 3.2 秒的理论余量。追上后能否并排，还得看刹车区。",
+  "尽早争取一次攻击",
+  "贴太近会损失弯道速度",
+  "先给轮胎和气流留空间",
+  "等太久就没有第二次机会",
+  "诺里斯选择持续缩小间隔。但后车每圈赚多少会随距离改变，前几圈的追赶速度很难一直保持。",
+  "看最后一弯出口，比盯着终点差距更有用。后车损失一点出弯速度，整条直道都在补这个缺口。"
+ ],
+ [
+  "轮胎温度和安全车队列",
+  "轮胎在一定温度范围内更容易抓住路面，慢速跟车会降温。转向、加速和制动能让轮胎重新承受负荷。",
+  "安全车带队时要遵守间距、速度和安全驾驶要求。队列按赛道上赶到的位置形成，紧跟在安全车后面不一定就是比赛第一。",
+  "伊莫拉的拉塞尔暂列第十，有机会第一次拿分。他用的是旧硬胎，排在安全车后很早就开始慢行，身后有换上较新软胎的对手。",
+  "低速跟随/轮胎逐渐冷却/重启第一脚油门",
+  "假设车手提出同样大小的加速要求，只改当时的轮胎状态。",
+  "仍在工作温度",
+  "轮胎更可能把动力传到地面，后轮较容易稳住。",
+  "已经偏冷",
+  "后轮可能先打滑，能稳定承受的加速幅度变小。",
+  "减少低温时失控的风险",
+  "重启抓地可能不足",
+  "争取恢复轮胎温度",
+  "升温动作本身需要抓地力",
+  "拉塞尔赛后说自己想让轮胎保持温度。他在加速和换挡过程中失控，不能据此认定某次左右摆动直接导致事故。",
+  "看似谁也不能超车的阶段，两辆车已在准备不同状态的重启。跟队时间不同，轮胎冷却程度就不同。"
+ ],
+ [
+  "动力供应商和客户车队",
+  "厂队自己参赛，所属厂商还可把发动机、电机等动力系统供应给另一支车队。客户仍负责自己的赛车和比赛。",
+  "按银石当时的规则，供应商向客户提供动力单元要遵守同规格等要求。积分归报名参赛的车队，供应商品牌没有合并积分。",
+  "先回到 2023 年续约谈判。迈凯伦已能用梅赛德斯动力赢比赛。梅赛德斯要决定是否为这位潜在对手继续供应 2026 至 2030 年的动力。2024 年英国站是后来检验这层关系的一场比赛。",
+  "同厂动力/两支车队调校/各自得分",
+  "假设厂队一辆夺冠、一辆退赛，共得 25 分。客户车队一辆第三，另一辆的名次可以改变。只算 2024 年正赛名次分。",
+  "客户第 3 和第 6",
+  "15 ＋ 8 ＝ 23 分。客户车队比厂队少 2 分。",
+  "客户第 3 和第 4",
+  "15 ＋ 12 ＝ 27 分。单算这场的名次分，客户比厂队多 2 分。",
+  "稳定供应合作和开发计划",
+  "客户可能在赛道赢过自己",
+  "给未来的客户安排留空间",
+  "双方难以提前确定新车接口",
+  "双方签下续约。长期规划的价值可以解释这笔合作，具体商业回报和私下权衡没有写在比赛结果里。",
+  "同一套动力仍要配合车身、轮胎和换胎时机。银石展示了厂队能赢单场，客户却可能取得更高的两车总分。"
+ ],
+ [
+  "动力部件配额与罚退",
+  "动力单元里的不同大件分别计数。同一车手在赛季中可以轮换已启用的合规部件，超额启用新件则要承担处罚。",
+  "2022 年内燃机、涡轮增压器以及两种能量回收电机各限 3 件。首次超额有发车位处罚，多名车手一起受罚时，要按当时的发车顺序规则排列。",
+  "维斯塔潘以 80 分优势到达斯帕。车队今后还需要更多可轮换的部件，后面几站有些很难超车，本站却有长直道接重刹弯。",
+  "启用额外部件/本站发车受罚/以后可继续轮换",
+  "假设都从第 14 位发车，只改变这条赛道上能追回的位置数。",
+  "追回 5 位",
+  "到第 9 位，正常满分正赛可得 2 分。",
+  "追回 11 位",
+  "到第 3 位。用同样的发车代价，仍有机会站上领奖台。",
+  "保留这站有利的发车机会",
+  "以后可能被迫在难超车的赛道换件",
+  "把处罚放在较易追赶的一站",
+  "中游发车更容易卷入碰撞",
+  "红牛领队解释过后续赛道的超车难度。车队主动选在斯帕启用新部件，接受失去有利发车位置的代价。",
+  "新部件带来的确定收益是赛季剩余阶段有更多轮换余地。下一站是否更快，还得看车况与赛道。"
+ ],
+ [
+  "套圈、解套与重启",
+  "第一名多跑了一整圈并追过某辆车，就叫套圈。安全车把车群排在一起，落后一圈的车可能夹在争冠军的两人中间。解套是按指令越过前车去补回那一圈。",
+  "2021 年若下达解套指令，符合条件的被套圈车辆应按程序通过。按当年规则，最后一辆解套车通过领跑车后，通常还要带到下一圈结束。先按事前规则判断，赛后再核对实际执行。",
+  "阿布扎比，汉密尔顿和维斯塔潘同分来到赛季最后一站。第 53 圈发生事故，领跑的汉密尔顿穿旧硬胎，尚不清楚能否清障并恢复比赛。",
+  "事故压缩间隔/决定进不进站/等待重启指令",
+  "全程 58 圈。只改安全车在哪一圈结束时离开。",
+  "第 57 圈末",
+  "第 58 圈还能争位置。后车的新软胎有机会发挥。",
+  "第 58 圈末",
+  "赛程已经用完，旧胎领跑者不必在绿旗下再守一个弯。",
+  "有新胎准备最后的对攻",
+  "若对手不进站、比赛不再重启就可能输",
+  "守住眼前的第一名",
+  "若直接重启就要用旧胎防守",
+  "领跑的梅赛德斯若先进站，红牛可以留场拿到位置。梅赛德斯选择留场，红牛则换上软胎。FIA 后来确认解套安排和安全车回站程序有误，比赛结果维持。",
+  "这场要分开看策略和执裁。只剩一圈时，安全车何时离开，决定两支车队花代价换来的东西能不能用上。"
+ ],
+ [
+  "提前松油滑行",
+  "车手在原本的刹车点之前松开油门，借惯性向前滑一小段，再踩刹车。少烧油的代价是可能丢一点时间。",
+  "2015 年正赛中途不能加油，当年按燃油质量限制比赛用量。不要把 2026 年按燃料能量限制流率的数字套到这场。",
+  "加拿大站，汉密尔顿领先，队友罗斯伯格紧追。车队根据已用燃油和剩余圈数估算，若一直这么跑，后面就得省得更多。",
+  "预测终点余油/分摊到剩余圈/挑不易被攻的位置",
+  "假设预计还缺 360 克，按每圈最多方便省 30 克来算。",
+  "还剩 18 圈",
+  "每圈省 20 克，能把收油分散到多个位置。",
+  "只剩 9 圈",
+  "每圈要省 40 克，超出假设的舒适范围，可能要明显让出圈速。",
+  "把末段留给防守",
+  "过早丢速让追兵贴近",
+  "先争取更大的安全距离",
+  "末段每圈被迫省得更多",
+  "汉密尔顿先在部分路段提前松油，接近终点时判断燃油足够，再按队友的圈速调整节奏。",
+  "同样少烧一份油，安排在对手最难攻击的位置，能减少它对名次的影响。"
+ ],
+ [
+  "前后轮之间的下压力分配",
+  "空气把赛车压向地面的力叫下压力。前轮分到多少会影响车头能否转进弯，后轮分到多少会影响车尾是否稳。",
+  "比较符合技术规定的两个前翼版本，要赶在排位后的改动限制生效前做出选择。进入封闭车检后不能为追求性能随意换版本。",
+  "2022 年摩纳哥街道窄、慢弯多、路面起伏大。梅赛德斯的新前翼改善后方气流，却让车手更难在某些弯把车头转进去。",
+  "前翼改变气流/前后轮受力改变/慢弯转向响应变化",
+  "教学假设。旧翼的总下压力 100 份，前轮 42 份。新翼总量固定为 104 份。",
+  "前轮分到 40 份",
+  "后轮 64 份。总量增加，前轮反而少 2 份。",
+  "前轮分到 45 份",
+  "后轮 59 份。前轮也增加，车手面对的是另一种平衡。",
+  "前轮更容易带动车头转向",
+  "少了一部分整车下压力",
+  "保住车尾和整车的收益",
+  "窄弯可能转不进去",
+  "技术复盘显示，梅赛德斯在摩纳哥用回旧版。这里很难靠加宽走线弥补车头响应不足，前轮的帮助尤其值钱。",
+  "工程师优化的是这条赛道上整圈的用时。总量更大的零件，如果把收益放错了位置，也可能跑得更慢。"
+ ]
+];
+function strip7(items,cl=''){
+ return `<ol class="strip7 ${cl}">${items.map((s,i)=>`<li><small>${pad(i+1)}</small><b>${s}</b></li>`).join('')}</ol>`
+}
+function storySetup7(s,i){
+ const a=caseGuides[i],year=s.where.slice(0,4);
+ return `<section class="guide7">
+ <div class="label7">01　先认清 · ${a[0]}</div><p>${a[1]}</p>
+ <div id="raceArt">${storyArt(i)}</div>
+ <div class="label7">02　它怎样影响比赛</div>${strip7(a[4].split('/'))}
+ <div class="label7">03　${year} 年的规则与现场</div>
+ <div class="law7"><b>当年规则</b><p>${a[2]}</p></div><p>${a[3]}</p>
+ <div class="caseBoard">${s.board.map(([l,v])=>`<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
+ ${lookupCase(i)}<details class="notes7"><summary>展开现场细节</summary>${caseParas(s.brief)}</details>
+ <div class="label7">04　换一个条件 · 教学示例</div>
+ <section class="what7"><p>${a[5]}</p><div class="try7">${[0,1].map(k=>`<button type="button" data-if7="${k}" aria-pressed="${!k}">${a[6+2*k]}</button>`).join('')}</div>
+ <p role="status" class="ifOut7">${a[7]}</p></section>
+ <div class="label7">05　${i===8?'从干事角度判断':i===4?'选择排查方法':i===5?'分配试验机会 · 模拟':'站在决策者的位置'}</div>
+ <div class="fork"><b>${s.ask}</b>${s.choices.map((label,k)=>`<button class="vote7" data-vote="${k}"><span><em>${'AB'[k]}</em>${label}</span><span><strong>${i===8?'依据':'收益'}</strong>${a[10+2*k]}</span><span><strong>${i===8?'疑点':'代价'}</strong>${a[11+2*k]}</span></button>`).join('')}<button class="skip" data-vote="-1">直接看复盘和录像 ↓</button></div></section>`
+}
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('[data-if7]');if(!btn||who<0)return;
+ for(let x of btn.parentElement.children)x.setAttribute('aria-pressed',String(x===btn));
+ const el=btn.closest('.what7');el.querySelector('.ifOut7').textContent=caseGuides[who][7+2*Number(btn.dataset.if7)];
+});
+function judgment7(s){
+ const a=caseGuides[s.id-1];
+ const why=s.id===9?'干事怎样裁决':s.id===6?'公开事实和模拟方案':s.id===5?'车队查到的原因':'为什么这样选';
+ const lens=[3,7,10,11,13,15,18].includes(s.id)?'决策的难处':'妙在哪里';
+ return `<dl class="judge7"><div><dt>${why}</dt><dd>${a[14]}</dd></div><div><dt>${lens}</dt><dd>${a[15]}</dd></div></dl>`
+}
+
+const chapters7=[
+ [
+  "赛季、一站和一场",
+  "F1 是世界一级方程式锦标赛。11 支车队各派两辆车，22 名车手在同一条封闭赛道上反复跑圈。每到一条赛道举办一个比赛周末，叫一站。全年所有分站合起来叫一个赛季。",
+  "全年没有淘汰赛。每站重新排发车顺序，积分却一站接一站累加。车手比个人总分，车队比两辆车合计的总分，各有一座年度冠军奖杯。",
+  "排位比一圈，正赛比全程",
+  "排位赛不会一起起跑。维修区出口开放后，车手各自挑时间上场，赛道上可以同时有很多辆车。每辆车过计时线开始自己的计时圈，绕一圈再过线才有成绩。",
+  "出场圈暖胎/过线开始计时/绕完一圈再过线",
+  "正赛排位简称 Q，冲刺排位简称 SQ。下面两列是两次独立的比赛，读其中一列即可。每节只取本人最快有效圈，晋级后重新计时。按 22 辆都正常做出成绩来算。",
+  "本节|自己的最快圈;下一节|从零开始",
+  "红灯熄灭之后，怎样分出冠军",
+  "排位最快通常拿到最前面的杆位。正赛通常先跑一圈暖胎，回到各自发车格，五盏红灯全部熄灭后一起起跑。领跑者跑完规定圈数，终点挥黑白格旗。名次先比完成圈数，同圈再比过线顺序，最后计入处罚。",
+  "正赛通常跑到总距离首次超过 305 公里的整圈，摩纳哥为 260 公里。冲刺赛通常超过 100 公里。下表为正常发满积分时的分数。每位车手的积分记在自己名下，也计入本站代表的车队。",
+  "只差最后一次出场的机会",
+  "排位快结束时，自己面前留条空路，和跟在别人后面借直道上的气流，可能互相冲突。倒计时归零前先过线开始这圈，才有机会把它跑完。",
+  "选择|可能得到|要承担;早出车|留足计时余量|可能没人带着跑;等前车|直道上减小阻力|堵在准备圈，错过计时",
+  "上海站 · 正赛赢家为什么还排年度第二",
+  "车手|澳洲站后|上海冲刺＋正赛|累计;拉塞尔|25|8 ＋ 18|51;安东内利|18|4 ＋ 25|47",
+  "安东内利在上海正赛第一，这一站共拿 29 分。但他赛前落后队友 7 分，这一站只追回 3 分。两人同时为梅赛德斯加了 55 分。全年就这样累加，直到车手榜和车队榜分别决出冠军。",
+  13,
+  9
+ ],
+ [
+  "把一圈分成三段看",
+  "转播上的 1:30.500 表示 1 分 30 秒 500 毫秒。赛车过计时线后再绕回来的用时叫圈速。数字越小，整圈越快。",
+  "车手得把速度降到轮胎能带着车转过去的程度。先看一个弯，再把它放回整圈。",
+  "轮胎同时承担三件事",
+  "轮胎接触地面的部分能传递的力有限，叫抓地力。直着走时，可以把更多抓地力拿去刹车。开始转弯，就要逐渐松刹车，让轮胎腾出改变方向的能力。",
+  "直线重刹/逐渐松刹并转向/回正方向再加速",
+  "假设下一个弯后接着很长的直道。晚刹在弯前领先，过弯太急却不能及早加油。下表按同一起点累计计时，越早到达越好。",
+  "教学假设|晚刹|早刹;到弯心|4.00 秒|4.08 秒;到出口|6.10 秒|6.12 秒;直道中段（假设）|9.50 秒|9.44 秒",
+  "计时表里，哪些数字能相加",
+  "一圈通常分为 S1、S2、S3 三段。一段变紫代表当时全场这一段最快。三段必须出自同一圈，才能相加成为该圈的成绩。",
+  "测速点只记录经过某处时的车速。排位赛靠该节最快有效单圈排名，被删掉的圈不算。正赛要把几十圈接起来，不能只顾最快的一圈。",
+  "队友用两条不同的路线",
+  "取同一弯、相近油量和胎况，先看弯心谁领先，再看谁先到下一个刹车点。两处顺序可能相反。",
+  "走法|受益位置|风险;晚刹、抢内侧|弯道入口|出口方向不正，晚加油;早收油、拉开弧线|弯后长直道|入弯时留下超车空间",
+  "日本站排位 · 安东内利怎样拿下杆位",
+  "比拉塞尔|这段用时差|累计结果;第一段|多 0.002 秒|落后 0.002 秒;第二段|少 0.168 秒|领先 0.166 秒;第三段|少 0.132 秒|领先 0.298 秒",
+  "安东内利在一个测速点只排第十八。但第二、三段省下的时间绰绰有余。看车载时，试着找出松刹车和重新踩油门的时刻，再看下一段差距有没有继续扩大。",
+  14,
+  13
+ ],
+ [
+  "五种颜色与两种计数方法",
+  "车手每次加速、刹车和转弯，都靠轮胎抓住地面。胶料不同，升温速度和磨损速度也不同。选胎决定眼下能跑多快、多久以后要换。",
+  "每站通常有三种干地胎和两种雨用胎。先认胎壁的彩圈，再看一次换胎怎样把整场分成两段。",
+  "走一趟维修区，时间花在哪里",
+  "无线电里喊 Box 是叫车手进站。主赛道上的对手全速行驶，进站的车却要减速、停下换轮，再限速开到出口。转播里的两秒往往只算停着的部分。",
+  "从入口减到限速/停车换四个轮子/离站并让新胎升温",
+  "下面按 2026 年通常配额，计算每位车手整个周末分到的干地胎。练习后要分批归还，排位用过的旧胎也可能保留。红色软胎一般较快升温，白色通常更耐久。绿胎用于湿滑路面，积水较多时可能要用蓝胎。",
+  "周末|白硬|黄中|红软|共计;常规|2|3|8|13 套;冲刺|2|4|6|12 套",
+  "为什么换了四条新胎，仍可能违规",
+  "四条实物组成一套，胶料配方决定一种规格。旧黄胎换成新黄胎，用了两套，仍然只有一种。正常连续进行的干地正赛通常至少要停一次。",
+  "若正赛中没有实际用过半雨胎或全雨胎，就要用至少两种干地规格，其中至少一种属于本站赛前指定的正赛规格。仅仅下过雨不算。冲刺赛没有这条要求。红旗暂停期间合规换胎也可能满足用胎要求。",
+  "对手也要换胎时，抢的是哪几圈",
+  "假设双方都还要停一次，损失相近。后车先停，在前车还用旧胎的这几圈跑出足够大的优势，等前车停完反而跑到前面，叫提前进站反超。",
+  "选择|适合的条件|风险;率先换胎|新胎很快升温，出口没车挡|最后几圈胎更老;延后再换|旧胎仍快，前方空旷|对手趁机把差距追回",
+  "奥地利站 · 两车都换了两次白胎",
+  "观察点|拉塞尔与维斯塔潘;跑完第 42 圈|拉塞尔领先 1.314 秒;第二次换胎|拉塞尔第 43 圈，维斯塔潘第 49 圈;跑完第 50 圈|两人相差 10.656 秒",
+  "第 50 圈两人分别落后当时的领跑者 7.545 和 18.201 秒，相减才是彼此差距。两次维修区通道用时合计只差 0.144 秒。还得看换胎前后在赛道上的速度和车流，不能把差距都记到技师头上。",
+  4,
+  14
+ ],
+ [
+  "后轮的两条动力来源",
+  "燃油在内燃机里燃烧，推动活塞带动轴旋转。电池把电送给电机，电机也能出力。这两套装置通过传动系统一起驱动后轮，合称混合动力系统。",
+  "发动机、电机、储能和相关控制装置等组成动力单元，转播里的 PU 指的就是它。",
+  "油箱余量和瞬时流率要分开读",
+  "车里还有多少油，决定还能跑多久。每秒可以把多少燃料能量送进发动机，决定这一刻可以投入多少能量。后者叫燃油能量流率。",
+  "一秒输入多少能量/扣掉热量等损失/剩下的功传到车轮",
+  "兆焦（MJ）是能量单位。每秒传递一千焦的能量，功率就是一千瓦（kW）。用整整一小时作单位表示流率，只是统一读数，不要求一直这样烧油。",
+  "例子|换算;假设燃油输入|2,700 兆焦／小时;每秒能量|2,700 ÷ 3,600 ＝ 0.75 兆焦;输入功率|750 千瓦;假设热效率 45%|发动机输出 337.5 千瓦",
+  "油箱有油，也不能随意多喷",
+  "2026 年燃油能量流率总上限是 3,000 兆焦／小时，低转速等条件下还有更严的限制。从维修区驶出开始赛前侦察圈后，到相应比赛结束信号出示，不能加油或抽油。",
+  "电机也有随车速变化的功率上限。追车者若符合条件，能在部分高速路段使用更高的电功率上限，这叫超车模式。第五讲会把资格和用电拆开看。",
+  "领先 4 秒，怎样一边省油一边防守",
+  "发动机少烧油和电机多帮一点，可以发生在同一圈的不同位置。工程师要比较省下的燃油和留给后车的机会。",
+  "路段|车手动作|后果;不容易进攻的弯前|提早松油滑行|烧油减少，可能损失少量时间;容易被超的直道|用先前存下的电|保住加速，后面余电减少",
+  "比利时排位 · 相同动力，差在最后一段",
+  "迈凯伦|前两段合计|第三段;诺里斯|76.414 秒|28.387 秒;皮亚斯特里|76.414 秒|28.602 秒",
+  "同一家动力供应商，两车终点差距 0.215 秒。皮亚斯特里过线那一刻甚至更快。计时表能锁定差距出在哪一段，要判定与用电、走线还是车流有关，还需要车上的记录。",
+  19,
+  14
+ ],
+ [
+  "电池、按键和超车模式",
+  "超车是后车跑到前车前面。只要当时允许争位置，就能靠更好的出弯或刹车完成。没有超车模式也照样能超车。",
+  "跟车过弯常受前车扰乱的气流影响。为增加追近后并排进攻的机会，2026 年的超车模式（Overtake）允许符合条件的车在部分高速区间用更高的电功率。",
+  "电池里有多少，和一秒能用多少",
+  "电机叫 MGU-K。刹车时，车轮反过来带动电机发电，能量存回电池。出弯时电机用这些电推车。功率用千瓦表示，衡量每秒传递多少能量。",
+  "刹车回收/电池暂存/出弯助推",
+  "当电池里有 1 兆焦可用，忽略损耗，以 250 千瓦输出可持续 4 秒，以 100 千瓦输出则能持续 10 秒。多用在这里，后面就少了。",
+  "转播用词|谁在做什么;Recharge 回收|电机发电，补充电量;Boost 按键|车手请求调用动力，领跑者也能用来防守;Overtake 超车模式|系统允许另一套输出上限，电量仍靠自己存",
+  "正赛里如何获得这项权限",
+  "系统先要开放。两车通过检测线时，后车落后必须小于本站公布的门槛。符合条件后再过激活线，收到车内提示才可用。下次检测若超过门槛，会在下一条激活线撤销。换位瞬间不会自动把资格交给对方。",
+  "正赛和冲刺赛开始或恢复后，领跑车首次通过检测线才开放。安全车带队、官方宣布低抓地状态等情况会关闭。练习和排位在系统开放时直接激活。下图按正常抓地、没有特殊限功率要求的基础规则计算。",
+  "眼前短直道还是下一条长直道",
+  "两条直道之间只有一次重刹。如果刹车只能补回一部分电，第一次进攻就会改变第二次防守的条件。",
+  "用电方式|机会|风险;先全力进攻|尽早进入前车身边|刚超过去就没电防守;把电留给长直道|高速区间能多维持几秒|弯里跟丢，下一次检测不达标",
+  "澳大利亚站 · 位置互换后再看一个弯",
+  "时间|拉塞尔与勒克莱尔;第 2 圈|拉塞尔完成超越;第 3 圈|勒克莱尔借超车模式夺回领先;第 9 圈|拉塞尔一号弯重刹抱死，第三名也接近",
+  "前后两车的角色会换，剩余电量却不会重置。追上、超过和守住要分三步看。这是迈阿密调整前的比赛，不应把后来某站的功率设置倒套回去。",
+  5,
+  13
+ ],
+ [
+  "空气怎样改变两辆车的距离",
+  "赛车把空气推向周围。空气也在推车，向下压的是下压力，向后拖的是阻力。下压力帮助轮胎抓地，阻力让直道加速更费劲。",
+  "先盯住两车之间的空气。看到后车在直道追近，又在弯里退开，并不矛盾。",
+  "顺着空气从车头走到车尾",
+  "车头的前翼先接触空气，车底的底板利用车底气流产生下压力，尾翼在车尾继续向下压。调校就是在规则允许的范围内，调整这几处的配合。",
+  "前翼分流/底板利用车底气流/尾翼稳住车尾",
+  "轮胎各有任务。把更多力加在后轮，未必能帮前轮转弯。",
+  "部位|主要作用|车手可能感到;前翼|帮助前轮抓地|车头更愿意入弯;底板|利用车底压力差|车身高度变化时抓地力改变;尾翼|帮助后轮抓地|车尾更稳，直道阻力也可能增加",
+  "车手在直道上能调整什么",
+  "2026 年在规定区域和开放条件下，车手可以切换允许活动的翼片，进入直道模式减少阻力，入弯前恢复弯道状态。具体区段由分站公布。",
+  "切翼片不要求追到前车一秒内。追车距离影响的是电机超车模式。基础翼面形状和车库里调好的车身设定，车手不能在车内随意改变。",
+  "一套设定要跑完整圈",
+  "假设两位队友在同一个高速右弯，一辆单独跑，另一辆贴着前车。先让两人都试一次没有前车的圈，再决定要不要调翼。",
+  "做法|能验证什么|容易混入什么;先单独再跟车|前车气流的影响|油量和胎温也在变化;同条件比较两副翼|弯道收益能否抵消直道损失|只看极速会漏掉出弯差距",
+  "同一赛季 · 两站的翼片权限",
+  "2026 分站|直道模式区|看比赛时注意;加拿大|4 段|车到指定区段，翼片是否切换;摩纳哥|0 段|全周末不用直道模式，仍设超车模式检测线",
+  "摩纳哥街道窄、转弯密。梅赛德斯在直道模式机构的整流罩区域增加小翼，把当地用不到的切换空间用于改善下压力。两套功能各有独立规则。",
+  20,
+  8
+ ],
+ [
+  "事故怎样改变整支车阵",
+  "赛道边出现碎片、受损的赛车或工作人员，后车还可能全速驶来。旗子、灯板和车内消息告诉车手，哪里要减速，哪里暂停争位置。",
+  "虚拟安全车（VSC）用计时限制每辆车。实体安全车（SC）直接开到赛道上领队。先看两种办法怎样改变差距。",
+  "先看信号影响多大范围",
+  "赛事总监负责现场比赛控制。事故发生后，可能只限制一个弯，也可能让整场暂停。处理程度由现场危险决定，不必按顺序逐级升级。",
+  "发现危险/发布旗语或指令/清障后按程序恢复",
+  "读旗语时还要看有没有覆盖全场的指令。",
+  "信号|影响范围|车手要做什么;黄旗|危险路段|减速，禁止超车，双黄须准备停车;绿旗|局部解除|该段恢复，仍要服从全场限制;虚拟安全车|全场|每段不能跑得比规定时间更快;实体安全车|全场|按指令排队慢行;红旗|全场暂停|禁止争位置，减速按指令回维修区",
+  "头车加速，后车何时可以超",
+  "普通安全车重启时，安全车关灯表示准备回站。领跑者可以开始控制节奏。其他车一般须等自己首次越过用于计圈的控制线，才可在赛道上超过正常行驶的对手。",
+  "实体安全车或虚拟安全车生效期间，跑过的圈数仍算在比赛内。红旗暂停后的重启顺序和起跑方式要看赛会通知，不能拿屏幕停下前那一瞬的排名代替。",
+  "现在进站还是守住位置",
+  "假设你领先后车 14 秒。平常进站净损失 21 秒，安全车出现后估计只损失 12 秒。越早发现窗口，越有机会赶在后车追上前完成换胎。",
+  "方案|估算|条件;正常速度下进站|14 − 21，落后 7 秒|需要重新超过对手;安全车刚出时进站|14 − 12，领先 2 秒|车阵尚未靠拢，维修区开放",
+  "墨西哥城 · 为什么在维修区换了领跑者",
+  "第 27 圈|通道用时|里面有什么;勒克莱尔|28.706 秒|包含 5 秒罚时;维斯塔潘|22.466 秒|没有这笔罚时",
+  "勒克莱尔此前因驶离赛道并获利被罚。执行普通时间罚时，须先停够规定时间，技师才能动手换胎。两车在维修区相差 6.240 秒，足以改变先后，不能全算成换胎手速。",
+  18,
+  9
+ ],
+ [
+  "从座舱向外看整辆车",
+  "所有车队遵守同一本技术规则，仍然可以设计出不同的赛车。先分清车手在哪里，哪些部件让车轮贴地，哪些部件帮车散热。",
+  "车架承载人和机械，悬挂把车轮与车身相连。左右两侧的空气入口还要喂给内部冷却器足够的空气。",
+  "同一台动力单元也会跑出不同表现",
+  "假设两队买到相同的动力系统。一队进气口小，另一队进气口大。进入前车身后的紊乱气流后，两辆车得到的冷却空气可能差很多。",
+  "进气口收集空气/冷却器交换热量/热空气从车身排出",
+  "一块部件的选择会改变别处的工作条件。",
+  "改动|希望得到|需要回头检查;放大冷却开口|带走更多热量|外部气流和阻力;降低底板|改善车底气流|过路肩时会不会触地;调整悬挂|车身姿态更稳定|凹凸路面上车轮能否贴地",
+  "一件零件要过三道检查",
+  "先看实物的尺寸、重量和强度。再查设计来源和知识产权。最后看现在这个时间点是否还允许改车。前两项合规，也不能在排位后想换就换。",
+  "前翼属于车队专属件，核心概念设计由本队负责。动力单元可以合规采购。轮胎按指定供应安排取得。封闭车检期间，获准按同规格修复与更换性能版本是两件事。",
+  "跟车时温度升高，要不要继续进攻",
+  "先比两段用同样动力跑出的记录。如果单独跑温度稳定、紧贴前车才持续上升，就要先检查散热通道和入口气流。",
+  "选择|收益|代价;退开一点|冷却器有机会得到更干净的气流|可能失去进攻距离;继续紧追|仍有机会立刻超车|若被迫降低输出，损失可能更大",
+  "2020 赛点车队 · 前后刹车导管为何判得不同",
+  "导管|此前经历|干事结论;前轮|相关设计已用于自己的 2019 赛车|接受在旧件上继续演化;后轮|新要求生效时才把外部方案用于新车|自主设计不足",
+  "刹车导管把空气送到制动部件附近。两组零件的设计历史不同，处理结果也不同。施蒂里亚站两车合计被扣 15 个车队积分并罚款，车手个人积分保留。",
+  8,
+  9
+ ],
+ [
+  "一片新前翼怎样得到上场机会",
+  "工程师先在电脑里计算气流，再把缩小的赛车模型放进风洞吹风，最后用实车验证。升级指把经过验证的新零件带到车上，目标是更快或更可靠。",
+  "这里先看风洞。它通过可控气流让工程师反复做同一件事，每次只改一个条件。",
+  "钱和试验次数分别记账",
+  "电脑计算气流叫计算流体力学（CFD）。它和风洞都受空气动力学测试限制（ATR）。即使仍有钱造新零件，也可能已经没有试验次数。",
+  "电脑筛形状/风洞对照新旧件/练习赛核对实车",
+  "风洞要分别数运行次数、吹风时间和设施占用时间。下面是每期的 100% 基准。",
+  "限制|基准|怎样消耗;运行次数|320 次|每次达到规定风速算运行;吹风时间|80 小时|在规定风速以上累计;占用时间|400 小时|占用设施的时间另算;电脑模拟|另设额度|新形状数量和计算资源分别记",
+  "排名如何改变测试机会",
+  "一年六个测试期。前三期看上一年车队榜，后三期按第三期最后一天结束时的当年车队榜重算。第一名拿基准的 70%，之后每退一名多 5 个百分点，到第十名封顶，新车队也用 115%。",
+  "预算帽另管符合定义的全年成本。2026 年不超过 24 站时，车队基数是 2.15 亿美元，另按规定调整。造件、备件和维修会占用资源，车手报酬等按规定排除。",
+  "只剩一个班次，先测哪件",
+  "旧车在路肩上突然失去前轮抓地，模拟却重现不了。电脑预测新前翼快 0.15 秒，这个数字是否可信取决于旧车误差究竟来自哪里。",
+  "安排|能回答的问题|可能付出的代价;测试新翼|理想条件下是否更快|原来的预测偏差还在;重新测旧车|能否找出误差来源|可能赶不上下次升级",
+  "红牛 2021 财年 · 超支怎样影响后来研发",
+  "金额为万英镑|计入成本|相对上限 11,803.6;原先申报|11,429.3|少 374.3;调整后|11,990.0|超 186.4",
+  "红牛接受罚款及连续 12 个月削减 10% 气动测试系数的处罚。假设原本能用 70%，调整后就是 70% × 90% ＝ 63%。这份历史协议说明，今天的账目会影响明天能做多少次试验。",
+  6,
+  8
+ ],
+ [
+  "冲线顺序和正式名次",
+  "冲线只确定赛车经过终点的顺序。赛会还要核对赛道行为和赛车本身是否合规。前者看计时和回放，后者可能要拆车测量。",
+  "先看车底。即使车手一路没有碰撞，赛车在高速时多次触地也可能留下合规问题。",
+  "一条处罚消息如何落到成绩表上",
+  "技术代表负责报告发现。赛事干事结合证据、规则和车队解释作出裁决。看到正在调查，代表结果尚未确定。",
+  "计时或车检发现异常/干事听取说明并裁决/更新成绩与积分",
+  "同样一个名次变化，要找对文件才能解释原因。",
+  "文件|回答的问题;临时成绩表|计入已有处罚后暂时排第几;技术代表报告|哪里测了多少，有何异常;干事决定|依据哪条规则，怎样处理;正式成绩表|最终列名和积分有没有改变",
+  "先把处罚分成两类",
+  "普通时间罚若已在合规停站中执行，就不再加一次。若需赛后加入，在完赛时间上加秒数再排序。取消成绩则把该车移出本站有效排名，其他合资格车手依次递补。",
+  "抗议通常针对具体违规或结果，复核需要满足新证据条件，上诉则由有权受理的机构审理可上诉的决定。读一份判罚，先确认是不是最新版本。",
+  "车底可能磨得太薄，继续追吗",
+  "车队能从传感器数据估计触地风险。赛后量具测得的剩余厚度，在比赛时还看不到。已经磨掉的材料也不会因放慢车速而恢复。",
+  "动作|潜在收益|风险;保持速度|有机会提升名次|可能磨到限值以下;避开颠簸、降低速度|减少接下来的磨损|既丢时间，也可能已来不及",
+  "2025 拉斯维加斯 · 同一位车手的三个名次",
+  "安东内利|名次|原因;过线时|第四|按终点先后;临时结果|第五|计入抢跑的 5 秒罚时;正式结果|第三|前方两辆迈凯伦成绩被取消",
+  "迈凯伦两辆车的后部滑块没有通过厚度检查。安东内利的罚时依然有效。先按时间重排，再移走被取消成绩的车，正好能从第四推到第三。",
+  10,
+  5
+ ]
+];
+// Reading order: overview, mechanism, rule, test, decision and actual race.
+const label7=(n,l)=>`<div class="label7"><em>${n}</em> ${l}</div>`;
+function sheet7(rows,extra=''){
+ const [h,...body]=rows.split(';').map(r=>r.split('|'));
+ const tr=(row,head=false)=>'<tr>'+row.map((cell,i)=>head?'<th scope="col">'+cell+'</th>':i?'<td>'+cell+'</td>':'<th scope="row">'+cell+'</th>').join('')+'</tr>';
+ return `<div class="sheet7 ${extra}"><table><thead>${tr(h,true)}</thead><tbody>${body.map(r=>tr(r)).join('')}</tbody></table></div>`;
+}
+function bars7(title,rows,limit,suffix=''){
+ return `<div class="bars7"><strong>${title}</strong>${rows.map(([l,x,c])=>`<div><span>${l}</span><i><b style="width:${100*x/limit}%;background:${c||mint}"></b></i><strong>${x}${suffix}</strong></div>`).join('')}</div>`
+}
+const track7=(d,w=46)=>path(d,'#aab6bd',w+7)+path(d,'#384e58',w)+path(d,'#dce7e7',1.5,'7 7');
+const mark7=(x,y,s,c=dark,size=17)=>txt(x,y,s,c,size);
+const chevron7=(x,y,deg=0,c=red)=>`<g transform="translate(${x} ${y}) rotate(${deg})">${path('M-7 -6L0 0L-7 6',c,3)}</g>`;
+function plate7(body,caption,h=185){
+ return `<div class="vChart plate7" role="group" aria-label="${caption}">${svg(body,410,h)}<p>${caption}</p></div>`
+}
+function board7(n){
+ const t=mark7,a=chevron7,car=mini;
+ switch(n){
+ case 0:return calendar7();
+ case 1:return plate7(track7('M-8 139 H147 Q204 139 204 83 Q204 32 264 32 H422',49)
+ +path('M0 155 H108 Q165 155 198 95 Q236 16 313 17 H418',gold,3)
+ +car(88,155,0,red,.95)+car(199,93,-61,red,.95)+car(315,17,0,red,.95)+a(151,144,-21,gold)+a(254,34,-20,gold)
+ +t(67,79,'① 直线刹车')+path('M68 87V118',dark,1.5)
+ +t(117,30,'② 松刹转弯')+path('M143 38L178 67',dark,1.5)
+ +t(320,98,'③ 回正加速')+path('M320 74V42',dark,1.5)
+ +t(312,141,'黄色线是行驶路线',mint,16),'从左往右看。弯心在车最贴近弯道内侧处。出口多带一点速度，优势可能一直延续到下一次刹车。');
+ case 2:return `<div class="vChart">${basisPicture(2,0)}<div class="stints7"><div><b>黄胎 · 20 圈</b><b>白胎 · 40 圈</b></div><small>起跑</small><small>进站一次</small><small>第 60 圈完赛</small></div><p>假设一场正赛跑 60 圈。上面每段色带代表一套胎连续跑的路程，叫一个胎段。两段之间换一次胎。</p></div>`;
+ case 3:return plate7(rect(16,16,97,48,'#fce2d8',6)+rect(16,114,97,48,'#ceece3',6)+t(64,46,'油箱')+t(64,144,'电池')
+ +path('M113 40H158',red,3)+a(158,40)+path('M113 138H158',mint,3)+a(158,138,0,mint)
+ +rect(163,16,101,48,'#fce2d8',6)+rect(163,114,101,48,'#ceece3',6)+t(213,46,'内燃机')+t(213,144,'电机')
+ +path('M264 40H291L323 86',red,3)+a(323,86,52)+path('M264 138H291L323 93',mint,3)+a(323,93,-53,mint)
+ +t(361,54,'后轮')+tyre(361,91,'#ddd','',28)+path('M361 121V179H61V166','#346691',2.5,'6 4')+a(61,166,-90,'#346691')
+ +t(214,99,'传动系统把两股力送往后轮',dark,16),'实线是加速时能量往哪里去。蓝色虚线表示减速时，后轮反带电机发电，把一部分能量存回电池。',195);
+ case 4:return plate7(track7('M-5 92H418',58)+mini(95,92,0,mint,1.05)+mini(203,92,0,red,1.05)+a(270,92,0,gold)
+ +path('M138 44V146',gold,4)+path('M306 44V146',red,4)+t(138,30,'检测线 · 量时间')+t(306,30,'激活线 · 给权限')
+ +t(60,151,'后车')+t(207,151,'前车')+t(321,172,'行驶方向 →',mint,15),'两辆车先后越过同一条检测线，计时系统算出间隔。后车若达标，还须过激活线并收到提示。示意图不按比例。');
+ case 5:return plate7(track7('M-15 97H431',70)+repeat(5,j=>path('M260 '+(74+j*11)+' Q220 '+(92+j*5)+' 197 '+(65+j*16)+' T138 '+(68+j*14),'#b1dce8',2))
+ +car(100,97,0,mint,1.35)+car(304,97,0,red,1.35)+t(95,35,'后车')+t(304,35,'前车')+t(200,161,'尾流区',mint)+a(385,97,0,gold),
+ '两车向右开。前车身后留下流速和方向不均的空气。后车直道上可能少受阻力，转弯时却可能失去压住车头的力。');
+ case 6:return plate7(track7('M-10 51H418',40)+track7('M-10 140H418',40)+car(65,51,0,mint,.85)+car(265,51,0,red,.85)+car(141,140,0,mint,.85)+car(197,140,0,red,.85)+rect(265,128,59,24,'#eff5f6')+rect(282,123,20,6,gold)+t(294,146,'SC',dark,16)+t(116,20,'虚拟安全车 · 各自按时限减速',dark,15)+t(164,109,'实体安全车 · 逐渐排成队',dark,15)+a(365,51,0,gold)+a(365,140,0,gold),'同样是全场减速，上图两车仍相隔一段距离。下图有一辆真正的领队车，后车可以逐渐跟上。');
+ case 7:return plate7(mini(210,91,0,'#d74936',3.55)+path('M128 26V158M288 26V158','#a9b7b8',1,'4 3')+t(61,38,'尾翼')+path('M64 46L126 65',dark,1.5)+t(350,40,'前翼')+path('M347 48L296 65',dark,1.5)+t(210,22,'驾驶舱')+path('M211 29V70',dark,1.5)+t(85,154,'后轮')+t(347,154,'前轮')+t(209,157,'侧箱')+path('M209 139L197 114',dark,1.5),'俯视赛车，车头朝右。车手坐在坚固的生存舱里，两侧是给散热器引入空气的侧箱。底板在车下方。');
+ case 8:return plate7(rect(11,32,388,119,'#dae6e8',10)+repeat(5,j=>path('M30 '+(53+j*19)+'H138',mint,2)+a(138,53+j*19,0,mint))+car(236,91,180,'#cb4930',2.1)+repeat(5,j=>path('M292 '+(57+j*17)+'Q335 '+(26+j*30)+' 381 '+(51+j*20),'#557483',2))+t(87,21,'可控风速')+t(231,21,'固定模型')+t(327,174,'测力、记录数据',mint,16),'在风洞里，模型车头朝左。让空气从左向右吹过，改变前翼或离地高度，再比较仪器测得的力。');
+ case 9:return plate7(rect(22,29,366,56,'#283f4c',6)+rect(58,85,294,15,'#b57a4a')+rect(205,100,87,20,'#758e96')+path('M16 154H394','#495359',5)+t(206,63,'车底的空气动力学底板','white')+t(98,130,'检查用木板',dark,16)+path('M118 114V99',dark,1.5)+t(340,126,'滑块',dark,16)+path('M309 119L279 110',dark,1.5)+path('M190 103V118',red,3)+t(205,179,'路面',mint,15),'从侧面看车底。触地会磨损规定位置，检查员用量具测剩余厚度。电视上看到的火花不能代替测量。')
+ }
+}
+function calendar7(){
+ const months=[...new Set(grandData.rounds.map(r=>r[1].slice(0,2)))];
+ return `<div class="map7">
+ <div class="year7"><b>2026</b><div><strong>23</strong> 站正赛</div><i>＋</i><div><strong>6</strong> 场冲刺</div><i>＝</i><div><strong>29</strong> 场计分</div></div>
+ <div class="week7"><p class="switch7">点两种周末对照看。蓝色排起跑顺序，橙色按名次给积分，灰色练习用来试车。</p><div class="weekBtns"><button type="button" data-week7="0" aria-pressed="true">常规周末 · 17 站</button><button type="button" data-week7="1" aria-pressed="false">冲刺周末 · 6 站</button></div><div class="day7" aria-live="polite"></div></div>
+ <details class="allRounds7" open><summary>全年 23 站　<span>点一站看三天安排</span></summary>
+ <div class="month7">${months.map(m=>`<div><b>${Number(m)} 月</b>${grandData.rounds.map(([p,d,s],i)=>d.startsWith(m)?`<button data-date7="${i}"><span>${d.slice(3)} 日</span>${p}${s?'<i>冲</i>':''}</button>`:'').join('')}</div>`).join('')}</div>
+ <div class="note7">当地正赛日期。标「冲」的分站另有冲刺赛。按实际举办记录排列，4 月没有分站。第 16 站巴林大奖赛在马来西亚雪邦举行。</div>
+ <a href="https://www.formula1.com/en/racing/2026" class="source" target="_blank" rel="noopener">F1 官方赛历 ↗</a></details></div>`
+}
+function selectRound7(i,move=false){
+ const [where,date,sprint,results]=grandData.rounds[i];
+ for(const b of document.querySelectorAll('[data-week7]'))b.setAttribute('aria-pressed',String(Boolean(+b.dataset.week7)===sprint));
+ for(const b of document.querySelectorAll('[data-date7]'))b.setAttribute('aria-pressed',String(+b.dataset.date7===i));
+ const d=new Date('2026-'+date.replace('.','-')+'T12:00:00Z');
+ const session=(title,role,kind='')=>`<div class="session7 ${kind}"><strong>${title}</strong><span>${role}</span></div>`;
+ const prac=j=>session('练习 '+j,'试车、试胎，不计分');
+ const grid=session('正赛排位','比单圈，排正赛起点','grid7'),race=session('正赛','集体起跑，前十得分','pts7');
+ const order=sprint?[[prac(1),session('冲刺排位','比单圈，排冲刺起点','grid7')],[session('冲刺赛','短距离，前八得分','pts7'),grid],[race]]:[[prac(1),prac(2)],[prac(3),grid],[race]];
+ const h=$('.day7');
+ h.innerHTML=`<div class="roundTitle7"><strong>第 ${i+1} 站 · ${where}</strong><span>${sprint?'两次排位 · 两场计分':'一次排位 · 一场计分'}</span></div>`+
+ order.map((pair,j)=>{const day=new Date(d.getTime()-(2-j)*86400000);
+ return `<div class="oneDay7"><div><strong>周${'日一二三四五六'[day.getUTCDay()]}</strong><small>${day.getUTCMonth()+1}/${day.getUTCDate()}</small></div>${pair.join('')}</div>`}).join('')+
+ `<p>${sprint?'冲刺排位和冲刺赛取代了第二、第三次练习。冲刺赛结束就计分，之后另比一次排位，决定正赛起跑顺序。':'前两天共三次练习。正赛排位决定发车顺序，只有最后一天的正赛计入全年积分。'} 发车位处罚可能改变排位结果对应的位置。</p>
+ <div class="roundWinner7">本站正赛冠军　<b>${grandData.drivers[results.find(x=>x[2]===1)[0]][1]}</b> <a href="#lesson-1-1" data-openround7="${i}">看赛后积分榜 →</a></div>`;
+ if(move)$('.week7').scrollIntoView({block:'start'});
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,a');if(!b)return;
+ const d=b.dataset;
+ if(d.week7!==undefined)selectRound7(+d.week7);
+ if(d.date7!==undefined)selectRound7(+d.date7,true);
+ if(d.openround7!==undefined)document.querySelector('[data-race="'+d.openround7+'"]')?.click();
+});
+function sessionRules7(){
+ return `<div class="funnel7" aria-label="正赛排位与冲刺排位各节用时">${[['22 辆','Q1 · 18 分','SQ1 · 12 分','淘汰 6 辆'],['16 辆','Q2 · 15 分','SQ2 · 10 分','淘汰 6 辆'],['10 辆','Q3 · 13 分','SQ3 · 8 分','争前 10 位']].map(([a,b,c,d],i)=>`<div><b>${a}</b><div><span>${b}</span><span>${c}</span></div><small>${d}</small></div>`).join('')}</div>`;
+}
+function scoreStrip7(){
+ return `<div class="scale7" role="group" aria-label="满额积分，按名次横向读表">${['名次','正赛','冲刺'].map((s,i)=>`<div><b>${s}</b>${Array.from({length:10},(_,j)=>`<span>${i===0?j+1:i===1?[25,18,15,12,10,8,6,4,2,1][j]:j<8?8-j:'–'}</span>`).join('')}</div>`).join('')}</div>`
+}
+function bookLesson7(n,seen){
+ const a=basics[n],r=chapters7[n],ex=storyData[r[17]-1];
+ const p=s=>'<p>'+glossary(s,seen)+'</p>';
+ const step=(i,label,heading,html)=>`<section class="basisStep unit7"><h3><span>${pad(i)} · ${label}</span>${heading}</h3>${html}</section>`;
+ const go=(idx,title)=>`<a class="expand7" href="#lesson-${n+1}-${idx}">${title} →</a>`;
+ const extra=[
+ ()=>scoreStrip7()+p('横着找名次，竖着看分数。比如两场都排第九，正赛得 2 分，冲刺赛得 0 分。最快单圈和排位第一都不另加分。')+go(8,'查缩短比赛的分数'),
+ ()=>strip7(['S1 第一段','S2 第二段','S3 第三段']),
+ ()=>strip7(['旧黄胎','换新黄胎','两套，仍是一种']),
+ ()=>bars7('燃油能量流率上限 · 兆焦／小时',[['总上限',3000],['9,000 转／分',2595,'#436687']],3000),
+ ()=>basisPicture(4,1),
+ ()=>sheet7('动作|靠什么改变速度|要求追近吗;切直道模式|翼片减小阻力|不用;超车模式|部分高速区间放宽电功率上限|正赛要'),
+ ()=>strip7(['安全车关灯','领跑者控速','过控制线后争位']),
+ ()=>strip7(['尺寸强度','设计来源','能否改装']),
+ ()=>bars7('常规单期风洞运行次数',[['第 1 名',224,'#dc452d'],['第 7 名',320],['第 10 名',368]],368,' 次'),
+ ()=>sheet7('裁决|示例;加 5 秒|甲领先 3 秒过线，未执行的 5 秒加入总时间，变成落后 2 秒;取消成绩|甲从有效排名移除，后面车手依次递补')
+ ][n]();
+ const controls=a.choices.map(([s],i)=>`<button type="button" data-compare="${i}" aria-pressed="${!i}" aria-controls="basisResult">${s}</button>`).join('');
+ const id=n+1;
+ const guided=`<section class="basicDemo"><h3><span>04 · 换个条件</span>${a.title}</h3><p>${a.setup}</p><div role="group" aria-label="切换条件">${controls}</div>${n===4?'<div class="twoLines"></div>':''}<p role="status" aria-live="polite" id="basisResult">${a.choices[0][1]}</p></section>`;
+ const decision=`<section class="move7"><h3><span>05 · 策略博弈</span>${r[11]}</h3>${p(r[12])}${sheet7(r[13])}${go(n===0?4:'practice',n===0?'看两辆车怎样完成排位':'亲手推演这个决策')}</section>`;
+ const lessonLinks=[[1,3,4,8],[1,4,8,13],[2,3,6,8],[2,8,12,15],[1,5,7,8],[2,5,7,8],[4,5,6,10],[2,7,9,13],[3,4,7,11],[2,4,7,13]][n];
+ const focus='<div class="focus7">'+lessonLinks.map(k=>go(k,lessons[n].lines.filter(x=>x[0]==='#')[k-1].slice(1))).join('')+'</div>';
+ const refs=a.refs.map(basisLink).join('');
+ const evidence=[[5,6],[5,4],[2,3],[1,3],[5],[2,5],[3,4],[2],[1],[7]][n].map(j=>extraLink(lessons[n].extras[j])).join('');
+ return `<section class="basis read7" aria-label="本讲图解">
+ ${step(1,'基本概念',r[0],'<p class="lead">'+glossary(r[1],seen)+'</p>'+ (n===0?p(r[2])+board7(n):board7(n)+p(r[2])))}
+ ${step(2,'运行原理',r[3],p(r[4])+strip7(r[5].split('/'))+p(r[6])+(n===0?sessionRules7()+p('第一节出局的六辆排第 17 至 22，第二节出局的六辆排第 11 至 16。最后十辆只用第三节的成绩争第一，前两节再快也不能带进来。')+go(4,'逐步看一场排位赛'):sheet7(r[7])))}
+ ${step(3,'具体规则',r[8],p(r[9])+p(r[10])+extra)}
+ <div class="basisRefs"><b>规则与资料</b>${refs}</div>
+ ${guided}${decision}
+ ${step(6,'真实复盘',r[14],sheet7(r[15],'result7')+p(r[16])+'<div class="basisRefs evidence7"><b>核对这场比赛</b>'+evidence+'</div>'+go(r[18],'查本场数据与详细过程'))}
+ <button class="related7" data-topic="${ex.id-1}"><small>延伸案例　/　${ex.where}</small><b>${ex.name}　→</b><span>到「F1 最有趣的地方」看录像，读完回到这里</span></button>
+ <details class="notes7"><summary>回顾本讲的四个重点</summary>${focus}</details>
+ <a class="quiz7" href="#lesson-${id}-${lessons[n].lines.filter(x=>x[0]==='#').length+1}">本讲小测 · ${lessons[n].quiz.length} 题　→</a>
+ </section>`;
+}
+function mode7(target){
+ const a=$('article');a.classList.toggle('open7',Boolean(target));
+ if(!target)stopMovies();
+}
+
+// Extra diagrams for readings that previously had only paragraphs.
+const detail7={
+ '2-3':'轮圈指向弯内/胎面受力变形/实际方向略偏',
+ '2-6':'直道末端重刹/车速下降，减小制动力/开始转向，留出抓地力',
+ '2-9':'比较点|要记录什么;分开前|两车同时开始计时;路线汇合时|用时和出口速度;下次刹车前|速度差有没有变成时间差',
+ '2-11':'原设定跑一组/只改一个条件/同弯比较油门与打滑',
+ '2-14':'假设｜激进开法|这段得失|累计;前 5 圈|快 0.90 秒|领先 0.90 秒;中间 5 圈|打平|领先 0.90 秒;后 10 圈|慢 1.40 秒|落后 0.50 秒',
+ '3-11':'假设｜同圈进站|车位里的情况;第 0 秒|第一辆车停稳;第 3.2 秒|第二辆车到，前方还没准备好;第 5 秒|可以接第二辆车。后车等了 1.8 秒',
+ '3-13':'假设｜换半雨胎|对比干胎|累计优势;湿的第一段|快 3 秒|3 秒;第二段|慢 1.2 秒|1.8 秒;第三段|慢 1.5 秒|只剩 0.3 秒',
+ '4-3':'油囊储存燃油/流量计记录供油/喷油器喷入气缸',
+ '4-5':'用同一对体积|算法|读数;压缩比|284.8 ÷ 17.8|16 比 1;单缸排量|284.8 − 17.8|267 毫升',
+ '4-6':'废气推动涡轮/同一根轴转动/压气机压入更多空气',
+ '4-7':'同样转速与扭矩|轮子转速|轮上扭矩;低挡|低|较大;高挡|高|较小',
+ '4-13':'同一套动力/比较车身阻力与散热/再看各段如何用电',
+ '5-9':'核对比赛日期/查本站规定的路段/看当时是否低抓地',
+ '5-12':'从哪里开始慢|可以继续查什么;弯道出口|轮胎是否打滑、何时加油;直道后段|风阻、用电上限、回收状态;只看测速点|无法确定原因',
+ '6-3':'空气进入车底/车底形成低压区/扩散器让气流流出',
+ '6-7':'同样紧跟前车|空气的影响|可能的结果;直道|阻力减小|离前车更近;快弯|下压力减弱|出弯被甩开',
+ '6-9':'赛道|要争取什么|要付出什么;摩纳哥|倾向增加下压力|可能多些阻力;蒙扎|优先考虑直道速度|弯道可用下压力可能减少',
+ '6-12':'固定同一个弯/匹配胎龄和油量/对比独跑和跟车',
+ '7-7':'情形|在安全车后依次排队;解套前|甲 → 乙（落后一圈）→ 丙;乙获准离队|甲 → 丙，乙加速绕回;乙追到队尾|甲 → 丙 → 乙',
+ '7-10':'红旗暂停争位/核对全场可确认的次序/按通知重新起跑',
+ '7-14':'加斯利的三笔记录|记在哪里;加时 30 秒|加入比赛总用时;落后 51.483 秒|已含加时，不能再加;另记 2 分|车手执照的处罚积分',
+ '8-5':'划出允许的空间/放入开口和外壳/再查内部材料和尺寸',
+ '8-6':'从照片读设计|能得到什么;看得见|进气口形状与位置变化;可以推测|外部气流可能改变;需要其他证据|内部冷却管路和实际圈速收益',
+ '8-8':'先查零件类别/辨别参考信息的来源/确认自主设计要求',
+ '8-11':'划出防撞结构/验证强度与安全/再找可减重的位置',
+ '8-12':'计时共用起点|规定上限|假设实测;离开赛车|7 秒|6 秒，合格;装回方向盘|总计 12 秒|总计 13 秒，超时',
+ '8-13':'确认封闭车检开始时间/对照允许操作清单/按规定申请或执行',
+ '8-14':'假设｜降温方法|损失时间;紧跟，连续限动力|4 × 0.25 ＝ 1 秒;先退开再接近|共 0.6 秒;相差|退开少损失 0.4 秒',
+ '9-5':'同一形状|形状数|算力用量示例;一种姿态|1|0.0015 MAUh;四种获准姿态|仍是 1|0.006 MAUh',
+ '9-6':'先看测试期边界/核对剩余额度/排除工厂停工日',
+ '9-9':'假设上限 2.15 亿美元|超支比例|2026 分类;超 429 万美元|小于 2%|轻微超支;超 430 万美元|等于 2%|重大超支',
+ '9-11':'假设｜试跑顺序|平均圈速;先跑旧件|91.00 秒;换新件|90.82 秒;换回旧件|90.80 秒;若赛道匀速变快|中间旧件应跑 90.90 秒，新件快约 0.08 秒',
+ '9-14':'此前已用 1 台/这次启用第 2 台/常规额度还剩 1 台',
+ '9-15':'重现原车问题/核对模型和实车/决定测旧车还是新翼',
+ '10-6':'观察方向盘动作/确认前轮实际变化/查当年适用的规则',
+ '10-9':'车号与文件版本/事实和适用条款/裁决及对成绩的影响',
+ '10-12':'日本站第 58 号文件|带着什么问题去看;逐项检查|该项目列了哪些车号;第 3 页|哪些项目可用全场数据核对;第 5 页|44 号车单独检查了什么'
+};
+function deepGuide7(n,j){
+ const row=detail7[(n+1)+'-'+j];
+ return !row?'':row.includes('|')?sheet7(row):strip7(row.split('/'));
+}
+
+function wire7(n){
+ if(!n)selectRound7(0);
+ const q=$('.jumpOutline');q.onclick=()=>{const d=$('.outline');d.focus({preventScroll:true});d.scrollIntoView({block:'start'})};
 }
 
 const $=s=>document.querySelector(s),pad=n=>('0'+n).slice(-2),main=$('main'),dialog=$('dialog');
@@ -2646,14 +3361,14 @@ function cards(){
 }
 function home(){
  const next=progress.begun?progress.last:0;
- main.innerHTML=`<div class="hero"><div class="wrap hero-grid"><div class="intro"><div class="tag"><i></i>2026 SEASON　/　十讲详解　V6.0</div><h1>看懂 <strong>F1</strong></h1><p>从全年 23 站读懂积分和赛制。<br>再做九次赛场推演，看看车队为什么这样选。</p><div class="actions"><a class="cta" href="#lesson-${next+1}">${progress.begun?'继续第 '+pad(next+1)+' 讲':'从第一讲开始'}　→</a><a class="garageLink" href="#garage">进入 3D 车库 ↗</a></div></div><div class="heroModel"><span class="modelid">APEX 26　/　教学模型</span><div id="stage"></div><div class="modelbar"><span id="hint">拖动旋转 · 点部件看详解</span>${controls()}</div></div></div></div>
+ main.innerHTML=`<div class="hero"><div class="wrap hero-grid"><div class="intro"><div class="tag"><i></i>2026 SEASON　/　十讲详解　V7.0</div><h1>看懂 <strong>F1</strong></h1><p>从赛历、起跑到最后一圈，跟着图解看懂比赛。<br>走进 20 个真实案例，试着替车队做一次选择。</p><div class="actions"><a class="cta" href="#lesson-${next+1}">${progress.begun?'继续第 '+pad(next+1)+' 讲':'从第一讲开始'}　→</a><a class="garageLink" href="#garage">进入 3D 车库 ↗</a></div></div><div class="heroModel"><span class="modelid">APEX 26　/　教学模型</span><div id="stage"></div><div class="modelbar"><span id="hint">拖动旋转 · 点部件看详解</span>${controls()}</div></div></div></div>
  ${funHome()}<div class="wrap syllabus" id="catalog"><div class="row"><h2>十讲课程 <small>01 — 10</small></h2><button data-pop="map" class="textbtn">六个模块怎么对应十讲？ ↗</button></div><div id="filter">${['全部课程',...modules].map((m,i)=>`<button data-filter="${i}" aria-pressed="${filter==i}">${m}</button>`).join('')}</div><div id="cards"></div></div>`;
  cards();setupStage(false);$('#filter').onclick=e=>{if(!e.target.dataset.filter)return;filter=+e.target.dataset.filter;for(let b of $('#filter').children)b.setAttribute('aria-pressed',+b.dataset.filter==filter);cards()}
 }
 function article(n){
- let l=lessons[n],seen=new Set(),section=0,body=startLesson(n,seen)+roadmap(n,l)+'<h3 class="caseIntro">'+basics[n].caseName+'</h3>',quiz='',ct=0;reading=n;progress.last=n;progress.begun=true;save();
+ let l=lessons[n],seen=new Set(),section=0,body=bookLesson7(n,seen)+roadmap(n,l)+'<h3 class="caseIntro">'+basics[n].caseName+'</h3>',quiz='',ct=0;reading=n;progress.last=n;progress.begun=true;save();
  for(let i=0;i<l.lines.length;i++){
-  let s=l.lines[i];if(s[0]==='#'){if(n===4&&section===8)body+=curveBox();body+=`<h2><em>${pad(++section)}</em>${s.slice(1)}</h2>`;continue}
+  let s=l.lines[i];if(s[0]==='#'){if(n===4&&section===8)body+=curveBox();body+=`<h2><em>${pad(++section)}</em>${s.slice(1)}</h2>`+deepGuide7(n,section);continue}
   if(s[0]==='|'){
    let row=0;body+='<table class="cols'+(s.split('|').length-1)+(n===8?' atr':'')+'">';while(l.lines[i]?.startsWith('|')){let td=row++?'td':'th';body+='<tr>'+l.lines[i].slice(1).split('|').map(c=>'<'+td+'>'+glossary(c,seen)+'</'+td+'>').join('')+'</tr>';i++}i--;body+='</table>';continue
   }
@@ -2666,8 +3381,8 @@ function article(n){
   if(s[0]==='>'){let [a,b]=s.slice(1).split('｜');body+=`<aside class="call"><b>${a}</b><p>${glossary(b,seen)}</p>${(a==='去车库动手'||a==='在模型里找一次')?'<a class="source" href="#garage-'+(n===1?2:n===3?6:5)+'">打开对应部件 ↗</a>':''}</aside>`;continue}
   body+=`<p>${glossary(s,seen)}</p>`
  }
- main.innerHTML=`<div class="wrap course"><aside class="rail"><a href="#catalog" class="back">←　回到课程目录</a>${lessons.map((o,i)=>`<a class="railLink ${i===n?'current':''}" href="#lesson-${i+1}"><em>${pad(i+1)}</em>${o.title}${progress.done[i]?'　✓':''}</a>`).join('')}<button class="extraFun" data-stories>F1 最有趣的地方</button><a class="railcar" href="#garage"><img src="${pics[2]}" alt="">进入 3D 车库 ↗</a></aside><article><a class="mobileBack" href="#catalog">← 十讲目录</a><div class="chapter"><div class="tag">LESSON　${pad(n+1)} / 10　 · 　${l.mod.map(i=>modules[i-1]).join(' ＋ ')}</div><h1>${l.title}</h1><p>${l.q}</p><div class="chapterTools"><small>点虚线词查看释义　·　${l.quiz.length} 道小测</small><button type="button" class="jumpOutline">本讲目录 ↓</button></div></div>${body}<details class="refs"><summary>规则出处与延伸阅读　/　${l.ref.length+l.extras.length}</summary>${l.ref.map(link).join('')}${l.extras.map(extraLink).join('')}</details><section class="quiz"><div class="row"><h2>这一讲，懂了吗？</h2><small id="score"></small></div><div id="qs"></div></section><div id="end"></div></article></div>`;
- attachFilms(n);bindLab(n);if(n===0){bindTiming();bindSeason();bindQualifying()}if(n===2)bindReplay();if(n===4)bindCurve();if(n)bindTrial(n);quizzes(n);ending(n);sideQuest(n);bindRoad();bindBasics(n)
+ main.innerHTML=`<div class="wrap course"><aside class="rail"><a href="#catalog" class="back">←　回到课程目录</a>${lessons.map((o,i)=>`<a class="railLink ${i===n?'current':''}" href="#lesson-${i+1}"><em>${pad(i+1)}</em>${o.title}${progress.done[i]?'　✓':''}</a>`).join('')}<button class="extraFun" data-stories>F1 最有趣的地方</button><a class="railcar" href="#garage"><img src="${pics[2]}" alt="">进入 3D 车库 ↗</a></aside><article><a class="mobileBack" href="#catalog">← 十讲目录</a><div class="chapter"><div class="tag">LESSON　${pad(n+1)} / 10　 · 　${l.mod.map(i=>modules[i-1]).join(' ＋ ')}</div><h1>${l.title}</h1><p>${l.q}</p><div class="chapterTools"><small>点虚线词查看释义　·　${l.quiz.length} 道小测</small><button type="button" class="jumpOutline">分节详读 ↓</button></div></div>${body}<details class="refs"><summary>规则出处与延伸阅读　/　${l.ref.length+l.extras.length}</summary>${l.ref.map(link).join('')}${l.extras.map(extraLink).join('')}</details><section class="quiz"><div class="row"><h2>这一讲，懂了吗？</h2><small id="score"></small></div><div id="qs"></div></section><div id="end"></div></article></div>`;
+ attachFilms(n);bindLab(n);if(n===0){bindTiming();bindSeason();bindQualifying()}if(n===2)bindReplay();if(n===4)bindCurve();if(n)bindTrial(n);quizzes(n);ending(n);sideQuest(n);bindRoad();bindBasics(n);wire7(n)
 }
 function quizzes(n){
  let count=0;
@@ -2726,7 +3441,7 @@ window.addEventListener('hashchange',route);window.addEventListener('scroll',bar
  const root=()=>dialog.open?dialog.querySelector('.meaning'):feature.open?feature.querySelector('.single'):$('main article')||$('#readout')||$('main');
  const asElement=node=>node?.nodeType===1?node:node?.parentElement;
  let ctx,style=0,selected=null,press=null,lastFocus,place,draft,revision=0;
- const pieces='p,blockquote,figcaption,.caseBoard,.qBoard,.question,.raceWalk li,.events li,.trial,.lab,.deepBox,.chart,.fork,table,.mathBox,.call,.movie,.entry';
+ const pieces='p,blockquote,figcaption,.day7,.strip7,.vChart,.what7,.session7,.basicDemo,.guide7 .law7,.caseBoard,.qBoard,.question,.raceWalk li,.events li,.trial,.lab,.deepBox,.chart,.fork,table,.mathBox,.call,.movie,.entry';
  function identifySelection(){
   if(sheet.open)return null;
   const sel=getSelection(),area=root();
@@ -2780,8 +3495,10 @@ window.addEventListener('hashchange',route);window.addEventListener('scroll',bar
   return choice||area.querySelector('p')||area.querySelector('h2,h1')||area;
  }
  function snapshot(node){
-  const box=node.closest('.qBoard,.trial,.lab,.deepBox,.question,.mathBox,#readout,.caseBoard,.replay,.fork,.curveBox,.basicDemo');
+  const box=node.closest('.qBoard,.trial,.lab,.deepBox,.question,.mathBox,#readout,.caseBoard,.replay,.fork,.curveBox,.basicDemo,.what7,.map7');
   if(!box)return '';
+  if(box.matches('.what7'))return read(box.querySelector('p'))+' · '+read(box.querySelector('[aria-pressed="true"]'))+' → '+read(box.querySelector('.ifOut7'));
+  if(box.matches('.map7'))return read(box.querySelector('.day7'));
   if(box.matches('.basicDemo'))return read(box.querySelector('h3'))+' · '+read(box.querySelector('p'))+' · '+read(box.querySelector('[aria-pressed="true"]'))+' → '+read(box.querySelector('#basisResult'));
   if(box.matches('.question')){
    const b=box.querySelector('button.ok,button.no');
@@ -2810,10 +3527,10 @@ window.addEventListener('hashchange',route);window.addEventListener('scroll',bar
    hash=p?'#garage-'+p.dataset.pick:'#garage';
   }else if(loc>=0&&$('article')){
    const lesson=lessons[loc],heads=currentHeadings;
-   const inBasics=term?heads[0]?.getBoundingClientRect().top>innerHeight:node.closest('.basis');
+   const inBasics=term?(!$('article').classList.contains('open7')||heads[0]?.getBoundingClientRect().top>innerHeight):node.closest('.basis');
    const n=inBasics?-1:term?$('#where')?.selectedIndex:heads.findLastIndex(h=>h===node||h.contains(node)||(h.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING)!==0);
    where='第 '+(loc+1)+' 讲 · '+lesson.title;hash='#lesson-'+(loc+1);
-   if(inBasics)where+=' / 本讲基础'+(node.closest('.basisStep')?' · '+read(node.closest('.basisStep').querySelector('h3')).slice(2):'');
+   if(inBasics)where+=' / 本讲基础'+(node.closest('.basisStep,.move7,.basicDemo')?' · '+read(node.closest('.basisStep,.move7,.basicDemo').querySelector('h3')).slice(2):'');
    if(n>=0){
     const title=heads[n].matches('.quiz')?'本讲小测':lesson.lines.filter(t=>t[0]==='#')[n].slice(1);
     where+=' / '+pad(n+1)+' '+title;hash+='-'+(n+1);
