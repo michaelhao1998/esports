@@ -889,6 +889,10 @@ article>.inline8 figcaption{border:0;font-size:18px;text-align:left;line-height:
  .station8,.inline8{margin-inline:0}
  .inline8 .compare8>div,.station8 .compare8>div{font-size:14px}
 }
+.hero .intro .proAccess{display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(360px,100%);padding:12px 16px;margin:17px 0 4px;background:#133b3d;color:#fff;border:1px solid #38716b;font-size:16px;font-weight:700;line-height:1.5;border-radius:6px;text-decoration:none}
+.hero .proAccess b{font-size:14px;color:#d0fa80;white-space:nowrap}
+.hero .intro .proAccess:hover{background:#075d51}
+@media(max-width:540px){.hero .intro .proAccess{padding:9px 13px;margin:12px auto 4px;font-size:15px}}
 </style></head>
 <body><header><div class="wrap top">
  <a href="#home" class="brand"><svg viewBox="0 0 55 32" aria-hidden="true"><path fill="#df2d1c" d="M0 30L21 2H53L47 10H26L11 30Z"/><path fill="#171d23" d="M17 30L29 14H43L37 22H33L27 30Z"/></svg>赛车课堂</a>
@@ -3877,7 +3881,7 @@ function cards(){
 }
 function home(){
  const next=progress.begun?progress.last:0;
- main.innerHTML=`<div class="hero"><div class="wrap hero-grid"><div class="intro"><div class="tag"><i></i>2026 SEASON　/　十讲详解　V8.0</div><h1>看懂 <strong>F1</strong></h1><p>从排位到赛后裁决，读懂一场大奖赛。<br>走进车队和赛事控制室，练习用规则与计时还原一次决定。</p><div class="actions"><a class="cta" href="#lesson-${next+1}">${progress.begun?'继续第 '+pad(next+1)+' 讲':'从第一讲开始'}　→</a><a class="garageLink" href="#operations">赛事从业者路线 ↓</a><a class="garageLink" href="#garage">3D 车库 ↗</a></div>${pinned8()}</div><div class="heroModel"><span class="modelid">APEX 26　/　教学模型</span><div id="stage"></div><div class="modelbar"><span id="hint">拖动旋转 · 点部件看详解</span>${controls()}</div></div></div></div>
+ main.innerHTML=`<div class="hero"><div class="wrap hero-grid"><div class="intro"><div class="tag"><i></i>2026 SEASON　/　十讲详解　V8.0</div><h1>看懂 <strong>F1</strong></h1><p>从排位到赛后裁决，读懂一场大奖赛。<br>走进车队和赛事控制室，练习用规则与计时还原一次决定。</p><div class="actions"><a class="cta" href="#lesson-${next+1}">${progress.begun?'继续第 '+pad(next+1)+' 讲':'从第一讲开始'}　→</a><a class="garageLink" href="#operations">入门实务练习 ↓</a><a class="garageLink" href="#garage">3D 车库 ↗</a></div><a class="proAccess" href="https://michaelhao1998.github.io/esports/f1/advanced/"><span>赛事从业者进阶课</span><b>36 讲　→</b></a>${pinned8()}</div><div class="heroModel"><span class="modelid">APEX 26　/　教学模型</span><div id="stage"></div><div class="modelbar"><span id="hint">拖动旋转 · 点部件看详解</span>${controls()}</div></div></div></div>
  ${funHome()}<div class="wrap syllabus" id="catalog"><div class="row"><h2>十讲课程 <small>01 — 10</small></h2><button data-pop="map" class="textbtn">六个模块怎么对应十讲？ ↗</button></div><div id="filter">${['全部课程',...modules].map((m,i)=>`<button data-filter="${i}" aria-pressed="${filter==i}">${m}</button>`).join('')}</div><div id="cards"></div></div>${directory8()}`;
  cards();setupStage(false);$('#filter').onclick=e=>{if(!e.target.dataset.filter)return;filter=+e.target.dataset.filter;for(let b of $('#filter').children)b.setAttribute('aria-pressed',+b.dataset.filter==filter);cards()}
 }
